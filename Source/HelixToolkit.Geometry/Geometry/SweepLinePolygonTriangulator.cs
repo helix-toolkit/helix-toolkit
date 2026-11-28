@@ -480,11 +480,11 @@ public static class SweepLinePolygonTriangulator
     internal static bool IsCCW(IList<Vector2> polygon)
     {
         var n = polygon.Count;
-        var area = 0.0f;
+        double area = 0;
         for (int p = n - 1, q = 0; q < n; p = q++)
         {
-            area += polygon[p].X * polygon[q].Y - polygon[q].X * polygon[p].Y;
+            area += (double)polygon[p].X * polygon[q].Y - (double)polygon[q].X * polygon[p].Y;
         }
-        return area > 0.0f;
+        return area > 0;
     }
 }
