@@ -12,9 +12,9 @@ public class UniformRandomVectorGenerator : IRandomVector
     {
         get
         {
-            var x = random.NextFloat(MinVector.X, MaxVector.X);
-            var y = random.NextFloat(MinVector.Y, MaxVector.Y);
-            var z = random.NextFloat(MinVector.Z, MaxVector.Z);
+            var x = NextComponent(MinVector.X, MaxVector.X);
+            var y = NextComponent(MinVector.Y, MaxVector.Y);
+            var z = NextComponent(MinVector.Z, MaxVector.Z);
             return new Vector3(x, y, z);
         }
     }
@@ -25,6 +25,17 @@ public class UniformRandomVectorGenerator : IRandomVector
         {
             return (uint)Math.Abs(random.Next());
         }
+    }
+
+    private float NextComponent(float min, float max)
+    {
+        if (min == max)
+        {
+            return min;
+        }
+
+        var value = (float)(min + ((double)max - min) * random.NextDouble());
+        return Math.Min(Math.Max(value, Math.Min(min, max)), Math.Max(min, max));
     }
 
     private readonly Random random = new(Environment.TickCount);
