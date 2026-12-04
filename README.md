@@ -96,7 +96,7 @@ HelixToolkit default is using right-handed Cartesian coordinate system, includin
 #### 2. Performance [Topics](https://github.com/helix-toolkit/helix-toolkit/wiki/Tips-on-performance-optimization-(WPF.SharpDX-and-UWP)) for WPF.SharpDX and UWP.
 
 #### 3. Following features are not supported currently on FeatureLevel 10 graphics card:
-FXAA, Order Independant Transparent Rendering, Particle system, Tessellation.
+FXAA, Order Independent Transparent Rendering, Particle system, Tessellation.
 
 #### 4. [Wiki](https://github.com/helix-toolkit/helix-toolkit/wiki) and useful [External Resources](https://github.com/helix-toolkit/helix-toolkit/wiki/External-References) on Computer Graphics.
 
@@ -143,7 +143,7 @@ We are currently developing the [next generation helix toolkit engine](https://g
 #### 2025-11-25
 [v3.1.2](https://github.com/helix-toolkit/helix-toolkit/releases/tag/v3.1.2) releases are available on nuget. [Release Note](/CHANGELOG.md)
 
-:bangbang: HelixToolkit v2 is in maintainance mode (Will only release new version on critical bug fixes). Moving forward, our focus will shift to the development of v3.
+:bangbang: HelixToolkit v2 is in maintenance mode (Will only release new version on critical bug fixes). Moving forward, our focus will shift to the development of v3.
 
 - [HelixToolkit.Maths](https://www.nuget.org/packages/HelixToolkit.Maths/3.1.2)
 - [HelixToolkit.Geometry](https://www.nuget.org/packages/HelixToolkit.Geometry/3.1.2)
