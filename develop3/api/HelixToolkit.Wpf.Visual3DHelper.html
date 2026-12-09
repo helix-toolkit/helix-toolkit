@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -89,7 +95,8 @@
 
 
   <h1 id="HelixToolkit_Wpf_Visual3DHelper" data-uid="HelixToolkit.Wpf.Visual3DHelper" class="text-break">
-Class Visual3DHelper  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L12"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class Visual3DHelper</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L12"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -153,92 +160,11 @@ Class Visual3DHelper  <a class="header-action link-secondary" title="View source
 </h2>
 
 
-  <a id="HelixToolkit_Wpf_Visual3DHelper_FindBounds_" data-uid="HelixToolkit.Wpf.Visual3DHelper.FindBounds*"></a>
-
-  <h3 id="HelixToolkit_Wpf_Visual3DHelper_FindBounds_System_Windows_Media_Media3D_Visual3D_System_Windows_Media_Media3D_Transform3D_" data-uid="HelixToolkit.Wpf.Visual3DHelper.FindBounds(System.Windows.Media.Media3D.Visual3D,System.Windows.Media.Media3D.Transform3D)">
-  FindBounds(Visual3D, Transform3D)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L92"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Finds the bounding box for the specified visual.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Rect3D FindBounds(this Visual3D visual, Transform3D transform)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>visual</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.media.media3d.visual3d">Visual3D</a></dt>
-    <dd><p>The visual.</p>
-</dd>
-    <dt><code>transform</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.media.media3d.transform3d">Transform3D</a></dt>
-    <dd><p>The transform of the visual.</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.media.media3d.rect3d">Rect3D</a></dt>
-    <dd><p>A <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.media.media3d.rect3d">Rect3D</a>.</p>
-</dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="HelixToolkit_Wpf_Visual3DHelper_FindBounds_" data-uid="HelixToolkit.Wpf.Visual3DHelper.FindBounds*"></a>
-
-  <h3 id="HelixToolkit_Wpf_Visual3DHelper_FindBounds_System_Windows_Media_Media3D_Visual3DCollection_" data-uid="HelixToolkit.Wpf.Visual3DHelper.FindBounds(System.Windows.Media.Media3D.Visual3DCollection)">
-  FindBounds(Visual3DCollection)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L63"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Finds the bounding box for a collection of Visual3Ds.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Rect3D FindBounds(this Visual3DCollection children)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>children</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.media.media3d.visual3dcollection">Visual3DCollection</a></dt>
-    <dd><p>The children.</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.media.media3d.rect3d">Rect3D</a></dt>
-    <dd><p>A <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.media.media3d.rect3d">Rect3D</a>.</p>
-</dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="HelixToolkit_Wpf_Visual3DHelper_Find_" data-uid="HelixToolkit.Wpf.Visual3DHelper.Find*"></a>
+  <a id="HelixToolkit_Wpf_Visual3DHelper_Find_" data-uid="HelixToolkit.Wpf.Visual3DHelper.Find*" data-overload></a>
 
   <h3 id="HelixToolkit_Wpf_Visual3DHelper_Find__1_System_Windows_DependencyObject_" data-uid="HelixToolkit.Wpf.Visual3DHelper.Find``1(System.Windows.DependencyObject)">
-  Find&lt;T&gt;(DependencyObject)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L31"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Find&lt;T&gt;(DependencyObject)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L31"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Finds the first child of the specified type.</p>
@@ -279,11 +205,92 @@ Class Visual3DHelper  <a class="header-action link-secondary" title="View source
 
 
 
-  <a id="HelixToolkit_Wpf_Visual3DHelper_GetTransform_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetTransform*"></a>
+  <a id="HelixToolkit_Wpf_Visual3DHelper_FindBounds_" data-uid="HelixToolkit.Wpf.Visual3DHelper.FindBounds*" data-overload></a>
+
+  <h3 id="HelixToolkit_Wpf_Visual3DHelper_FindBounds_System_Windows_Media_Media3D_Visual3D_System_Windows_Media_Media3D_Transform3D_" data-uid="HelixToolkit.Wpf.Visual3DHelper.FindBounds(System.Windows.Media.Media3D.Visual3D,System.Windows.Media.Media3D.Transform3D)">
+    <span dir="auto">FindBounds(Visual3D, Transform3D)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L92"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Finds the bounding box for the specified visual.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Rect3D FindBounds(this Visual3D visual, Transform3D transform)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>visual</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.media.media3d.visual3d">Visual3D</a></dt>
+    <dd><p>The visual.</p>
+</dd>
+    <dt><code>transform</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.media.media3d.transform3d">Transform3D</a></dt>
+    <dd><p>The transform of the visual.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.media.media3d.rect3d">Rect3D</a></dt>
+    <dd><p>A <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.media.media3d.rect3d">Rect3D</a>.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HelixToolkit_Wpf_Visual3DHelper_FindBounds_" data-uid="HelixToolkit.Wpf.Visual3DHelper.FindBounds*" data-overload></a>
+
+  <h3 id="HelixToolkit_Wpf_Visual3DHelper_FindBounds_System_Windows_Media_Media3D_Visual3DCollection_" data-uid="HelixToolkit.Wpf.Visual3DHelper.FindBounds(System.Windows.Media.Media3D.Visual3DCollection)">
+    <span dir="auto">FindBounds(Visual3DCollection)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L63"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Finds the bounding box for a collection of Visual3Ds.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Rect3D FindBounds(this Visual3DCollection children)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>children</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.media.media3d.visual3dcollection">Visual3DCollection</a></dt>
+    <dd><p>The children.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.media.media3d.rect3d">Rect3D</a></dt>
+    <dd><p>A <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.media.media3d.rect3d">Rect3D</a>.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HelixToolkit_Wpf_Visual3DHelper_GetTransform_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetTransform*" data-overload></a>
 
   <h3 id="HelixToolkit_Wpf_Visual3DHelper_GetTransform_System_Windows_Media_Media3D_Visual3D_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetTransform(System.Windows.Media.Media3D.Visual3D)">
-  GetTransform(Visual3D)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L130"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetTransform(Visual3D)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L130"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the total transform for the specified visual.</p>
@@ -318,11 +325,11 @@ Class Visual3DHelper  <a class="header-action link-secondary" title="View source
 
 
 
-  <a id="HelixToolkit_Wpf_Visual3DHelper_GetTransformTo_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetTransformTo*"></a>
+  <a id="HelixToolkit_Wpf_Visual3DHelper_GetTransformTo_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetTransformTo*" data-overload></a>
 
   <h3 id="HelixToolkit_Wpf_Visual3DHelper_GetTransformTo_System_Windows_Media_Media3D_Visual3D_System_Windows_Media_Media3D_Model3D_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetTransformTo(System.Windows.Media.Media3D.Visual3D,System.Windows.Media.Media3D.Model3D)">
-  GetTransformTo(Visual3D, Model3D)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L320"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetTransformTo(Visual3D, Model3D)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L320"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the transform from the specified Visual3D to the specified Model3D.</p>
@@ -360,11 +367,11 @@ Class Visual3DHelper  <a class="header-action link-secondary" title="View source
 
 
 
-  <a id="HelixToolkit_Wpf_Visual3DHelper_GetViewport_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetViewport*"></a>
+  <a id="HelixToolkit_Wpf_Visual3DHelper_GetViewport_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetViewport*" data-overload></a>
 
   <h3 id="HelixToolkit_Wpf_Visual3DHelper_GetViewport_System_Windows_Media_Media3D_Visual3D_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetViewport(System.Windows.Media.Media3D.Visual3D)">
-  GetViewport(Visual3D)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L336"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetViewport(Visual3D)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L336"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the viewport for the specified visual.</p>
@@ -399,11 +406,11 @@ Class Visual3DHelper  <a class="header-action link-secondary" title="View source
 
 
 
-  <a id="HelixToolkit_Wpf_Visual3DHelper_GetViewport3D_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetViewport3D*"></a>
+  <a id="HelixToolkit_Wpf_Visual3DHelper_GetViewport3D_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetViewport3D*" data-overload></a>
 
   <h3 id="HelixToolkit_Wpf_Visual3DHelper_GetViewport3D_System_Windows_Media_Media3D_Visual3D_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetViewport3D(System.Windows.Media.Media3D.Visual3D)">
-  GetViewport3D(Visual3D)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L160"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetViewport3D(Visual3D)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L160"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the parent <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.controls.viewport3d">Viewport3D</a> from the specified visual.</p>
@@ -438,11 +445,11 @@ Class Visual3DHelper  <a class="header-action link-secondary" title="View source
 
 
 
-  <a id="HelixToolkit_Wpf_Visual3DHelper_GetViewportTransform_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetViewportTransform*"></a>
+  <a id="HelixToolkit_Wpf_Visual3DHelper_GetViewportTransform_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetViewportTransform*" data-overload></a>
 
   <h3 id="HelixToolkit_Wpf_Visual3DHelper_GetViewportTransform_System_Windows_Media_Media3D_Visual3D_" data-uid="HelixToolkit.Wpf.Visual3DHelper.GetViewportTransform(System.Windows.Media.Media3D.Visual3D)">
-  GetViewportTransform(Visual3D)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L185"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetViewportTransform(Visual3D)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L185"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the transform to viewport space.</p>
@@ -477,11 +484,11 @@ Class Visual3DHelper  <a class="header-action link-secondary" title="View source
 
 
 
-  <a id="HelixToolkit_Wpf_Visual3DHelper_IsAttachedToViewport3D_" data-uid="HelixToolkit.Wpf.Visual3DHelper.IsAttachedToViewport3D*"></a>
+  <a id="HelixToolkit_Wpf_Visual3DHelper_IsAttachedToViewport3D_" data-uid="HelixToolkit.Wpf.Visual3DHelper.IsAttachedToViewport3D*" data-overload></a>
 
   <h3 id="HelixToolkit_Wpf_Visual3DHelper_IsAttachedToViewport3D_System_Windows_Media_Media3D_Visual3D_" data-uid="HelixToolkit.Wpf.Visual3DHelper.IsAttachedToViewport3D(System.Windows.Media.Media3D.Visual3D)">
-  IsAttachedToViewport3D(Visual3D)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L224"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">IsAttachedToViewport3D(Visual3D)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L224"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Determines whether the visual is attached to a Viewport3D.</p>
@@ -516,11 +523,11 @@ Class Visual3DHelper  <a class="header-action link-secondary" title="View source
 
 
 
-  <a id="HelixToolkit_Wpf_Visual3DHelper_Traverse_" data-uid="HelixToolkit.Wpf.Visual3DHelper.Traverse*"></a>
+  <a id="HelixToolkit_Wpf_Visual3DHelper_Traverse_" data-uid="HelixToolkit.Wpf.Visual3DHelper.Traverse*" data-overload></a>
 
   <h3 id="HelixToolkit_Wpf_Visual3DHelper_Traverse__1_System_Windows_Media_Media3D_Visual3D_System_Action___0_System_Windows_Media_Media3D_Transform3D__" data-uid="HelixToolkit.Wpf.Visual3DHelper.Traverse``1(System.Windows.Media.Media3D.Visual3D,System.Action{``0,System.Windows.Media.Media3D.Transform3D})">
-  Traverse&lt;T&gt;(Visual3D, Action&lt;T, Transform3D&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L292"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Traverse&lt;T&gt;(Visual3D, Action&lt;T, Transform3D&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L292"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Traverses the Visual3D/Model3D tree and invokes the specified action on each Model3D of the specified type.</p>
@@ -558,11 +565,11 @@ Class Visual3DHelper  <a class="header-action link-secondary" title="View source
 
 
 
-  <a id="HelixToolkit_Wpf_Visual3DHelper_Traverse_" data-uid="HelixToolkit.Wpf.Visual3DHelper.Traverse*"></a>
+  <a id="HelixToolkit_Wpf_Visual3DHelper_Traverse_" data-uid="HelixToolkit.Wpf.Visual3DHelper.Traverse*" data-overload></a>
 
   <h3 id="HelixToolkit_Wpf_Visual3DHelper_Traverse__1_System_Windows_Media_Media3D_Visual3D_System_Action___0_System_Windows_Media_Media3D_Visual3D_System_Windows_Media_Media3D_Transform3D__" data-uid="HelixToolkit.Wpf.Visual3DHelper.Traverse``1(System.Windows.Media.Media3D.Visual3D,System.Action{``0,System.Windows.Media.Media3D.Visual3D,System.Windows.Media.Media3D.Transform3D})">
-  Traverse&lt;T&gt;(Visual3D, Action&lt;T, Visual3D, Transform3D&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L309"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Traverse&lt;T&gt;(Visual3D, Action&lt;T, Visual3D, Transform3D&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L309"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Traverses the Visual3D/Model3D tree and invokes the specified action on each Model3D of the specified type.</p>
@@ -600,11 +607,11 @@ Class Visual3DHelper  <a class="header-action link-secondary" title="View source
 
 
 
-  <a id="HelixToolkit_Wpf_Visual3DHelper_Traverse_" data-uid="HelixToolkit.Wpf.Visual3DHelper.Traverse*"></a>
+  <a id="HelixToolkit_Wpf_Visual3DHelper_Traverse_" data-uid="HelixToolkit.Wpf.Visual3DHelper.Traverse*" data-overload></a>
 
   <h3 id="HelixToolkit_Wpf_Visual3DHelper_Traverse__1_System_Windows_Media_Media3D_Visual3DCollection_System_Action___0_System_Windows_Media_Media3D_Transform3D__" data-uid="HelixToolkit.Wpf.Visual3DHelper.Traverse``1(System.Windows.Media.Media3D.Visual3DCollection,System.Action{``0,System.Windows.Media.Media3D.Transform3D})">
-  Traverse&lt;T&gt;(Visual3DCollection, Action&lt;T, Transform3D&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L252"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Traverse&lt;T&gt;(Visual3DCollection, Action&lt;T, Transform3D&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L252"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Traverses the Visual3D/Model3D tree and invokes the specified action on each Model3D of the specified type.</p>
@@ -642,11 +649,11 @@ Class Visual3DHelper  <a class="header-action link-secondary" title="View source
 
 
 
-  <a id="HelixToolkit_Wpf_Visual3DHelper_Traverse_" data-uid="HelixToolkit.Wpf.Visual3DHelper.Traverse*"></a>
+  <a id="HelixToolkit_Wpf_Visual3DHelper_Traverse_" data-uid="HelixToolkit.Wpf.Visual3DHelper.Traverse*" data-overload></a>
 
   <h3 id="HelixToolkit_Wpf_Visual3DHelper_Traverse__1_System_Windows_Media_Media3D_Visual3DCollection_System_Action___0_System_Windows_Media_Media3D_Visual3D_System_Windows_Media_Media3D_Transform3D__" data-uid="HelixToolkit.Wpf.Visual3DHelper.Traverse``1(System.Windows.Media.Media3D.Visual3DCollection,System.Action{``0,System.Windows.Media.Media3D.Visual3D,System.Windows.Media.Media3D.Transform3D})">
-  Traverse&lt;T&gt;(Visual3DCollection, Action&lt;T, Visual3D, Transform3D&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L272"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Traverse&lt;T&gt;(Visual3DCollection, Action&lt;T, Visual3D, Transform3D&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Helpers/Visual3DHelper.cs/#L272"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Traverses the Visual3D/Model3D tree and invokes the specified action on each Model3D of the specified type.</p>

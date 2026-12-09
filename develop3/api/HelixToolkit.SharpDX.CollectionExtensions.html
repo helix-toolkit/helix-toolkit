@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -89,7 +95,8 @@
 
 
   <h1 id="HelixToolkit_SharpDX_CollectionExtensions" data-uid="HelixToolkit.SharpDX.CollectionExtensions" class="text-break">
-Class CollectionExtensions  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Extensions/CollectionExtensions.cs/#L6"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class CollectionExtensions</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Extensions/CollectionExtensions.cs/#L6"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -152,11 +159,62 @@ Class CollectionExtensions  <a class="header-action link-secondary" title="View 
 </h2>
 
 
-  <a id="HelixToolkit_SharpDX_CollectionExtensions_GetArrayByType_" data-uid="HelixToolkit.SharpDX.CollectionExtensions.GetArrayByType*"></a>
+  <a id="HelixToolkit_SharpDX_CollectionExtensions_Get_" data-uid="HelixToolkit.SharpDX.CollectionExtensions.Get*" data-overload></a>
+
+  <h3 id="HelixToolkit_SharpDX_CollectionExtensions_Get__2_System_Collections_Generic_IDictionary___0___1____0_" data-uid="HelixToolkit.SharpDX.CollectionExtensions.Get``2(System.Collections.Generic.IDictionary{``0,``1},``0)">
+    <span dir="auto">Get&lt;K, V&gt;(IDictionary&lt;K, V&gt;, K)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Extensions/CollectionExtensions.cs/#L105"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Tries to get a value from a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2">IDictionary&lt;TKey, TValue&gt;</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static V? Get&lt;K, V&gt;(this IDictionary&lt;K, V&gt; dict, K key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dict</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2">IDictionary</a>&lt;K, V&gt;</dt>
+    <dd><p>The respective dictionary.</p>
+</dd>
+    <dt><code>key</code> <span class="xref">K</span></dt>
+    <dd><p>The respective key.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">V</span></dt>
+    <dd><p>The value if exists, else <code>null</code>.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>K</code></dt>
+    <dd><p>The type of the key.</p>
+</dd>
+    <dt><code>V</code></dt>
+    <dd><p>The type of the value.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="HelixToolkit_SharpDX_CollectionExtensions_GetArrayByType_" data-uid="HelixToolkit.SharpDX.CollectionExtensions.GetArrayByType*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_CollectionExtensions_GetArrayByType__1_System_Collections_Generic_IList___0__" data-uid="HelixToolkit.SharpDX.CollectionExtensions.GetArrayByType``1(System.Collections.Generic.IList{``0})">
-  GetArrayByType&lt;T&gt;(IList&lt;T&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Extensions/CollectionExtensions.cs/#L78"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetArrayByType&lt;T&gt;(IList&lt;T&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Extensions/CollectionExtensions.cs/#L78"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -193,11 +251,11 @@ Class CollectionExtensions  <a class="header-action link-secondary" title="View 
 
 
 
-  <a id="HelixToolkit_SharpDX_CollectionExtensions_GetInternalArray_" data-uid="HelixToolkit.SharpDX.CollectionExtensions.GetInternalArray*"></a>
+  <a id="HelixToolkit_SharpDX_CollectionExtensions_GetInternalArray_" data-uid="HelixToolkit.SharpDX.CollectionExtensions.GetInternalArray*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_CollectionExtensions_GetInternalArray__1_System_Collections_Generic_List___0__" data-uid="HelixToolkit.SharpDX.CollectionExtensions.GetInternalArray``1(System.Collections.Generic.List{``0})">
-  GetInternalArray&lt;T&gt;(List&lt;T&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Extensions/CollectionExtensions.cs/#L73"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetInternalArray&lt;T&gt;(List&lt;T&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Extensions/CollectionExtensions.cs/#L73"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the internal array of a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List&lt;T&gt;</a>.</p>
@@ -226,57 +284,6 @@ Class CollectionExtensions  <a class="header-action link-secondary" title="View 
   <dl class="parameters">
     <dt><code>T</code></dt>
     <dd><p>The type of the elements.</p>
-</dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="HelixToolkit_SharpDX_CollectionExtensions_Get_" data-uid="HelixToolkit.SharpDX.CollectionExtensions.Get*"></a>
-
-  <h3 id="HelixToolkit_SharpDX_CollectionExtensions_Get__2_System_Collections_Generic_IDictionary___0___1____0_" data-uid="HelixToolkit.SharpDX.CollectionExtensions.Get``2(System.Collections.Generic.IDictionary{``0,``1},``0)">
-  Get&lt;K, V&gt;(IDictionary&lt;K, V&gt;, K)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Extensions/CollectionExtensions.cs/#L105"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Tries to get a value from a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2">IDictionary&lt;TKey, TValue&gt;</a>.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static V? Get&lt;K, V&gt;(this IDictionary&lt;K, V&gt; dict, K key)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>dict</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2">IDictionary</a>&lt;K, V&gt;</dt>
-    <dd><p>The respective dictionary.</p>
-</dd>
-    <dt><code>key</code> <span class="xref">K</span></dt>
-    <dd><p>The respective key.</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><span class="xref">V</span></dt>
-    <dd><p>The value if exists, else <code>null</code>.</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>K</code></dt>
-    <dd><p>The type of the key.</p>
-</dd>
-    <dt><code>V</code></dt>
-    <dd><p>The type of the value.</p>
 </dd>
   </dl>
 

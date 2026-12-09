@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -89,7 +95,8 @@
 
 
   <h1 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase" class="text-break">
-Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L15"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class DX11RenderBufferProxyBase</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L15"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -191,11 +198,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 </h2>
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase__ctor_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.#ctor*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase__ctor_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.#ctor*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase__ctor_HelixToolkit_SharpDX_IDeviceResources_System_Boolean_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.#ctor(HelixToolkit.SharpDX.IDeviceResources,System.Boolean)">
-  DX11RenderBufferProxyBase(IDeviceResources, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L287"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DX11RenderBufferProxyBase(IDeviceResources, bool)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L287"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.html">DX11RenderBufferProxyBase</a> class.</p>
@@ -231,9 +238,40 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
+  <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_d2dTarget" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.d2dTarget">
+    <span dir="auto">d2dTarget</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L79"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The D2D controls</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected D2DTargetProxy? d2dTarget</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HelixToolkit.SharpDX.Core2D.D2DTargetProxy.html">D2DTargetProxy</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_VSyncInterval" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.VSyncInterval">
-  VSyncInterval
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L212"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">VSyncInterval</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L212"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The vertical synchronize internal. Only valid under swapchain rendering mode. Default = 0</p>
@@ -262,46 +300,15 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-
-  <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_d2dTarget" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.d2dTarget">
-  d2dTarget
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L79"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>The D2D controls</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">protected D2DTargetProxy? d2dTarget</code></pre>
-  </div>
-
-
-
-
-  <h4 class="section">Field Value</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="HelixToolkit.SharpDX.Core2D.D2DTargetProxy.html">D2DTargetProxy</a></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
   <h2 class="section" id="properties">Properties
 </h2>
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_BackBuffer_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.BackBuffer*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_BackBuffer_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.BackBuffer*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_BackBuffer" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.BackBuffer">
-  BackBuffer
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L40"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">BackBuffer</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L40"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -328,11 +335,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ColorBuffer_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ColorBuffer*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ColorBuffer_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ColorBuffer*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ColorBuffer" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ColorBuffer">
-  ColorBuffer
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L29"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ColorBuffer</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L29"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -359,11 +366,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ColorBufferSampleDesc_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ColorBufferSampleDesc*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ColorBufferSampleDesc_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ColorBufferSampleDesc*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ColorBufferSampleDesc" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ColorBufferSampleDesc">
-  ColorBufferSampleDesc
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L273"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ColorBufferSampleDesc</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L273"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the sample description.</p>
@@ -392,11 +399,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_D2DTarget_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.D2DTarget*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_D2DTarget_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.D2DTarget*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_D2DTarget" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.D2DTarget">
-  D2DTarget
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L86"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">D2DTarget</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L86"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the d2 d controls.</p>
@@ -425,11 +432,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DepthStencilBuffer_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DepthStencilBuffer*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DepthStencilBuffer_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DepthStencilBuffer*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DepthStencilBuffer" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DepthStencilBuffer">
-  DepthStencilBuffer
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L54"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DepthStencilBuffer</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L54"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The depth stencil buffer</p>
@@ -457,11 +464,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DepthStencilBufferNoMSAA_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DepthStencilBufferNoMSAA*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DepthStencilBufferNoMSAA_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DepthStencilBufferNoMSAA*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DepthStencilBufferNoMSAA" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DepthStencilBufferNoMSAA">
-  DepthStencilBufferNoMSAA
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L69"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DepthStencilBufferNoMSAA</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L69"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The depth stencil buffer</p>
@@ -489,11 +496,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Device_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Device*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Device_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Device*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Device" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Device">
-  Device
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L216"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Device</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L216"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The currently used Direct3D Device</p>
@@ -521,11 +528,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Device2D_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Device2D*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Device2D_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Device2D*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Device2D" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Device2D">
-  Device2D
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L229"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Device2D</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L229"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the device2 d.</p>
@@ -554,11 +561,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DeviceContext2D_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DeviceContext2D*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DeviceContext2D_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DeviceContext2D*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DeviceContext2D" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DeviceContext2D">
-  DeviceContext2D
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L242"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DeviceContext2D</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L242"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the device context2 d.</p>
@@ -587,11 +594,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DeviceContextPool_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DeviceContextPool*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DeviceContextPool_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DeviceContextPool*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DeviceContextPool" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DeviceContextPool">
-  DeviceContextPool
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L120"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DeviceContextPool</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L120"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the device context pool.</p>
@@ -620,11 +627,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DeviceResources_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DeviceResources*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DeviceResources_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DeviceResources*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DeviceResources" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DeviceResources">
-  DeviceResources
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L255"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DeviceResources</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L255"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the device resources.</p>
@@ -653,11 +660,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Format_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Format*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Format_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Format*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Format" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Format">
-  Format
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L198"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Format</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L198"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the texture format.</p>
@@ -686,11 +693,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_FullResDepthStencilPool_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.FullResDepthStencilPool*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_FullResDepthStencilPool_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.FullResDepthStencilPool*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_FullResDepthStencilPool" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.FullResDepthStencilPool">
-  FullResDepthStencilPool
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L132"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FullResDepthStencilPool</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L132"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -717,11 +724,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_FullResPPBuffer_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.FullResPPBuffer*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_FullResPPBuffer_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.FullResPPBuffer*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_FullResPPBuffer" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.FullResPPBuffer">
-  FullResPPBuffer
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L123"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FullResPPBuffer</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L123"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -748,11 +755,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_FullResRenderTargetPool_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.FullResRenderTargetPool*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_FullResRenderTargetPool_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.FullResRenderTargetPool*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_FullResRenderTargetPool" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.FullResRenderTargetPool">
-  FullResRenderTargetPool
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L141"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FullResRenderTargetPool</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L141"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -779,11 +786,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_HalfResDepthStencilPool_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.HalfResDepthStencilPool*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_HalfResDepthStencilPool_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.HalfResDepthStencilPool*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_HalfResDepthStencilPool" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.HalfResDepthStencilPool">
-  HalfResDepthStencilPool
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L150"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HalfResDepthStencilPool</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L150"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -810,11 +817,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_HalfResRenderTargetPool_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.HalfResRenderTargetPool*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_HalfResRenderTargetPool_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.HalfResRenderTargetPool*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_HalfResRenderTargetPool" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.HalfResRenderTargetPool">
-  HalfResRenderTargetPool
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L159"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HalfResRenderTargetPool</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L159"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -841,11 +848,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_HasMSAA_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.HasMSAA*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_HasMSAA_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.HasMSAA*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_HasMSAA" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.HasMSAA">
-  HasMSAA
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L280"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HasMSAA</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L280"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Whether render target/depth stencil buffer are MSAA buffers.</p>
@@ -873,11 +880,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Initialized_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Initialized*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Initialized_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Initialized*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Initialized" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Initialized">
-  Initialized
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L191"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Initialized</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L191"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets a value indicating whether this is initialized.</p>
@@ -906,11 +913,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_MSAA_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.MSAA*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_MSAA_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.MSAA*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_MSAA" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.MSAA">
-  MSAA
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L203"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">MSAA</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L203"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Set MSAA level. If set to Two/Four/Eight, the actual level is set to minimum between Maximum and Two/Four/Eight</p>
@@ -938,11 +945,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_QuarterResDepthStencilPool_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.QuarterResDepthStencilPool*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_QuarterResDepthStencilPool_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.QuarterResDepthStencilPool*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_QuarterResDepthStencilPool" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.QuarterResDepthStencilPool">
-  QuarterResDepthStencilPool
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L168"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">QuarterResDepthStencilPool</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L168"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -969,11 +976,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_QuarterResRenderTargetPool_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.QuarterResRenderTargetPool*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_QuarterResRenderTargetPool_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.QuarterResRenderTargetPool*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_QuarterResRenderTargetPool" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.QuarterResRenderTargetPool">
-  QuarterResRenderTargetPool
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L177"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">QuarterResRenderTargetPool</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L177"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1000,11 +1007,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_TargetHeight_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.TargetHeight*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_TargetHeight_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.TargetHeight*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_TargetHeight" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.TargetHeight">
-  TargetHeight
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L109"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">TargetHeight</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L109"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the height of the target.</p>
@@ -1033,11 +1040,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_TargetWidth_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.TargetWidth*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_TargetWidth_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.TargetWidth*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_TargetWidth" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.TargetWidth">
-  TargetWidth
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L99"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">TargetWidth</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L99"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the width of the target.</p>
@@ -1066,11 +1073,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_UseDepthStencilBuffer_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.UseDepthStencilBuffer*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_UseDepthStencilBuffer_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.UseDepthStencilBuffer*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_UseDepthStencilBuffer" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.UseDepthStencilBuffer">
-  UseDepthStencilBuffer
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L265"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">UseDepthStencilBuffer</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L265"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets a value indicating whether [use depth stencil buffer].</p>
@@ -1103,11 +1110,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 </h2>
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_BeginDraw_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.BeginDraw*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_BeginDraw_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.BeginDraw*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_BeginDraw" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.BeginDraw">
-  BeginDraw()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L639"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">BeginDraw()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L639"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Begins the draw.</p>
@@ -1135,11 +1142,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ClearRenderTarget_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ClearRenderTarget*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ClearRenderTarget_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ClearRenderTarget*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ClearRenderTarget_HelixToolkit_SharpDX_Render_DeviceContextProxy_HelixToolkit_Maths_Color4_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ClearRenderTarget(HelixToolkit.SharpDX.Render.DeviceContextProxy,HelixToolkit.Maths.Color4)">
-  ClearRenderTarget(DeviceContextProxy, Color4)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L591"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ClearRenderTarget(DeviceContextProxy, Color4)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L591"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Clears the render target.</p>
@@ -1171,11 +1178,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ClearRenderTarget_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ClearRenderTarget*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ClearRenderTarget_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ClearRenderTarget*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ClearRenderTarget_HelixToolkit_SharpDX_Render_DeviceContextProxy_HelixToolkit_Maths_Color4_System_Boolean_System_Boolean_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ClearRenderTarget(HelixToolkit.SharpDX.Render.DeviceContextProxy,HelixToolkit.Maths.Color4,System.Boolean,System.Boolean)">
-  ClearRenderTarget(DeviceContextProxy, Color4, bool, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L602"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ClearRenderTarget(DeviceContextProxy, Color4, bool, bool)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L602"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Clears the buffers with the clear-color</p>
@@ -1209,11 +1216,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ClearRenderTargetBinding_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ClearRenderTargetBinding*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ClearRenderTargetBinding_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ClearRenderTargetBinding*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_ClearRenderTargetBinding_HelixToolkit_SharpDX_Render_DeviceContextProxy_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.ClearRenderTargetBinding(HelixToolkit.SharpDX.Render.DeviceContextProxy)">
-  ClearRenderTargetBinding(DeviceContextProxy)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L582"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ClearRenderTargetBinding(DeviceContextProxy)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L582"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Clears the render target binding.</p>
@@ -1242,11 +1249,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DisposeBuffers_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DisposeBuffers*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DisposeBuffers_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DisposeBuffers*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DisposeBuffers" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DisposeBuffers">
-  DisposeBuffers()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L449"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DisposeBuffers()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L449"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Disposes the buffers.</p>
@@ -1269,11 +1276,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_EndDraw_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.EndDraw*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_EndDraw_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.EndDraw*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_EndDraw" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.EndDraw">
-  EndDraw()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L647"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">EndDraw()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L647"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Ends the draw.</p>
@@ -1301,11 +1308,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_GetMSAASampleDescription_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.GetMSAASampleDescription*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_GetMSAASampleDescription_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.GetMSAASampleDescription*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_GetMSAASampleDescription" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.GetMSAASampleDescription">
-  GetMSAASampleDescription()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L466"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetMSAASampleDescription()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L466"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1332,11 +1339,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Initialize_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Initialize*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Initialize_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Initialize*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Initialize_System_Int32_System_Int32_HelixToolkit_SharpDX_MSAALevel_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Initialize(System.Int32,System.Int32,HelixToolkit.SharpDX.MSAALevel)">
-  Initialize(int, int, MSAALevel)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L621"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Initialize(int, int, MSAALevel)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L621"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Initializes.</p>
@@ -1376,11 +1383,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_OnCreateBackBuffer_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.OnCreateBackBuffer*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_OnCreateBackBuffer_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.OnCreateBackBuffer*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_OnCreateBackBuffer_System_Int32_System_Int32_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.OnCreateBackBuffer(System.Int32,System.Int32)">
-  OnCreateBackBuffer(int, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L464"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">OnCreateBackBuffer(int, int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L464"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1414,11 +1421,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_OnCreateRenderTargetAndDepthBuffers_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.OnCreateRenderTargetAndDepthBuffers*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_OnCreateRenderTargetAndDepthBuffers_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.OnCreateRenderTargetAndDepthBuffers*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_OnCreateRenderTargetAndDepthBuffers_System_Int32_System_Int32_System_Boolean_HelixToolkit_SharpDX_Utilities_ShaderResourceViewProxy__HelixToolkit_SharpDX_Utilities_ShaderResourceViewProxy__" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.OnCreateRenderTargetAndDepthBuffers(System.Int32,System.Int32,System.Boolean,HelixToolkit.SharpDX.Utilities.ShaderResourceViewProxy@,HelixToolkit.SharpDX.Utilities.ShaderResourceViewProxy@)">
-  OnCreateRenderTargetAndDepthBuffers(int, int, bool, out ShaderResourceViewProxy?, out ShaderResourceViewProxy?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L501"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">OnCreateRenderTargetAndDepthBuffers(int, int, bool, out ShaderResourceViewProxy?, out ShaderResourceViewProxy?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L501"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1453,11 +1460,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_OnDispose_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.OnDispose*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_OnDispose_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.OnDispose*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_OnDispose_System_Boolean_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.OnDispose(System.Boolean)">
-  OnDispose(bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L664"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">OnDispose(bool)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L664"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Releases unmanaged and - optionally - managed resources.</p>
@@ -1486,11 +1493,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Present_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Present*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Present_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Present*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Present" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Present">
-  Present()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L655"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Present()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L655"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Presents this drawing..</p>
@@ -1518,11 +1525,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_RaiseOnDeviceLost_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.RaiseOnDeviceLost*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_RaiseOnDeviceLost_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.RaiseOnDeviceLost*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_RaiseOnDeviceLost" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.RaiseOnDeviceLost">
-  RaiseOnDeviceLost()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L679"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">RaiseOnDeviceLost()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L679"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Raises the on device lost.</p>
@@ -1545,11 +1552,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Resize_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Resize*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Resize_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Resize*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_Resize_System_Int32_System_Int32_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.Resize(System.Int32,System.Int32)">
-  Resize(int, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L631"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Resize(int, int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L631"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Resize render target and depthbuffer resolution</p>
@@ -1584,11 +1591,11 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
 
-  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_SetDefaultRenderTargets_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.SetDefaultRenderTargets*"></a>
+  <a id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_SetDefaultRenderTargets_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.SetDefaultRenderTargets*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_SetDefaultRenderTargets_HelixToolkit_SharpDX_Render_DeviceContextProxy_System_Boolean_" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.SetDefaultRenderTargets(HelixToolkit.SharpDX.Render.DeviceContextProxy,System.Boolean)">
-  SetDefaultRenderTargets(DeviceContextProxy, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L570"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">SetDefaultRenderTargets(DeviceContextProxy, bool)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L570"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Sets the default render-targets</p>
@@ -1624,8 +1631,8 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_DeviceLost" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.DeviceLost">
-  DeviceLost
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L24"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DeviceLost</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L24"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Occurs when [on device lost].</p>
@@ -1655,8 +1662,8 @@ Class DX11RenderBufferProxyBase  <a class="header-action link-secondary" title="
 
 
   <h3 id="HelixToolkit_SharpDX_Render_DX11RenderBufferProxyBase_OnNewBufferCreated" data-uid="HelixToolkit.SharpDX.Render.DX11RenderBufferProxyBase.OnNewBufferCreated">
-  OnNewBufferCreated
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L20"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">OnNewBufferCreated</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Render/RenderBuffers/DX11RenderBufferProxyBase.cs/#L20"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Occurs when [on new buffer created].</p>

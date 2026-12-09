@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -89,7 +95,8 @@
 
 
   <h1 id="HelixToolkit_SharpDX_DynamicOctreeBase_1" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1" class="text-break">
-Class DynamicOctreeBase&lt;T&gt;  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L12"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class DynamicOctreeBase&lt;T&gt;</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L12"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -185,11 +192,11 @@ Class DynamicOctreeBase&lt;T&gt;  <a class="header-action link-secondary" title=
 </h2>
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1__ctor_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.#ctor*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1__ctor_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.#ctor*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1__ctor_HelixToolkit_Maths_BoundingBox__HelixToolkit_SharpDX_IDynamicOctree_HelixToolkit_SharpDX_OctreeBuildParameter_System_Collections_Generic_Stack_System_Collections_Generic_KeyValuePair_System_Int32_HelixToolkit_SharpDX_IDynamicOctree_____" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.#ctor(HelixToolkit.Maths.BoundingBox@,HelixToolkit.SharpDX.IDynamicOctree,HelixToolkit.SharpDX.OctreeBuildParameter,System.Collections.Generic.Stack{System.Collections.Generic.KeyValuePair{System.Int32,HelixToolkit.SharpDX.IDynamicOctree[]}})">
-  DynamicOctreeBase(ref BoundingBox, IDynamicOctree?, OctreeBuildParameter?, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L226"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DynamicOctreeBase(ref BoundingBox, IDynamicOctree?, OctreeBuildParameter?, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L226"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates an octTree with a suggestion for the bounding region containing the items.</p>
@@ -225,11 +232,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1__ctor_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.#ctor*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1__ctor_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.#ctor*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1__ctor_HelixToolkit_Maths_BoundingBox__System_Collections_Generic_List__0__HelixToolkit_SharpDX_IDynamicOctree_HelixToolkit_SharpDX_OctreeBuildParameter_System_Collections_Generic_Stack_System_Collections_Generic_KeyValuePair_System_Int32_HelixToolkit_SharpDX_IDynamicOctree_____" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.#ctor(HelixToolkit.Maths.BoundingBox@,System.Collections.Generic.List{`0},HelixToolkit.SharpDX.IDynamicOctree,HelixToolkit.SharpDX.OctreeBuildParameter,System.Collections.Generic.Stack{System.Collections.Generic.KeyValuePair{System.Int32,HelixToolkit.SharpDX.IDynamicOctree[]}})">
-  DynamicOctreeBase(ref BoundingBox, List&lt;T&gt;?, IDynamicOctree?, OctreeBuildParameter?, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L196"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DynamicOctreeBase(ref BoundingBox, List&lt;T&gt;?, IDynamicOctree?, OctreeBuildParameter?, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L196"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates an oct tree which encloses the given region and contains the provided objects.</p>
@@ -267,11 +274,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1__ctor_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.#ctor*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1__ctor_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.#ctor*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1__ctor_HelixToolkit_SharpDX_IDynamicOctree_HelixToolkit_SharpDX_OctreeBuildParameter_System_Collections_Generic_Stack_System_Collections_Generic_KeyValuePair_System_Int32_HelixToolkit_SharpDX_IDynamicOctree_____" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.#ctor(HelixToolkit.SharpDX.IDynamicOctree,HelixToolkit.SharpDX.OctreeBuildParameter,System.Collections.Generic.Stack{System.Collections.Generic.KeyValuePair{System.Int32,HelixToolkit.SharpDX.IDynamicOctree[]}})">
-  DynamicOctreeBase(IDynamicOctree?, OctreeBuildParameter?, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L210"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DynamicOctreeBase(IDynamicOctree?, OctreeBuildParameter?, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L210"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -308,8 +315,8 @@ Note: if items are outside this region, the region will be automatically resized
 
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_modelHits" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.modelHits">
-  modelHits
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L146"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">modelHits</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L146"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -338,8 +345,8 @@ Note: if items are outside this region, the region will be automatically resized
 
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_stack" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.stack">
-  stack
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L26"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">stack</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L26"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>internal stack for tree traversal</p>
@@ -369,8 +376,8 @@ Note: if items are outside this region, the region will be automatically resized
 
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_treeBuilt" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.treeBuilt">
-  treeBuilt
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L54"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">treeBuilt</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L54"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -401,11 +408,11 @@ Note: if items are outside this region, the region will be automatically resized
 </h2>
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_ActiveNodes_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.ActiveNodes*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_ActiveNodes_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.ActiveNodes*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_ActiveNodes" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.ActiveNodes">
-  ActiveNodes
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L120"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ActiveNodes</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L120"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.IDynamicOctree.html#HelixToolkit_SharpDX_IDynamicOctree_ActiveNodes">ActiveNodes</a></p>
@@ -433,11 +440,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_AutoDeleteIfEmpty_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.AutoDeleteIfEmpty*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_AutoDeleteIfEmpty_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.AutoDeleteIfEmpty*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_AutoDeleteIfEmpty" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.AutoDeleteIfEmpty">
-  AutoDeleteIfEmpty
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L160"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">AutoDeleteIfEmpty</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L160"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Delete the octant if there is no object or child octant inside it.</p>
@@ -465,11 +472,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Bound_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Bound*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Bound_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Bound*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Bound" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Bound">
-  Bound
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L68"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Bound</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L68"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.IOctreeBasic.html#HelixToolkit_SharpDX_IOctreeBasic_Bound">Bound</a></p>
@@ -497,11 +504,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_ChildNodes_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.ChildNodes*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_ChildNodes_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.ChildNodes*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_ChildNodes" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.ChildNodes">
-  ChildNodes
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L110"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ChildNodes</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L110"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.IDynamicOctree.html#HelixToolkit_SharpDX_IDynamicOctree_ChildNodes">ChildNodes</a></p>
@@ -529,11 +536,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HasChildren_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HasChildren*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HasChildren_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HasChildren*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HasChildren" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HasChildren">
-  HasChildren
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1353"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HasChildren</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1353"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.IDynamicOctree.html#HelixToolkit_SharpDX_IDynamicOctree_HasChildren">HasChildren</a></p>
@@ -561,11 +568,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitPathBoundingBoxes_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitPathBoundingBoxes*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitPathBoundingBoxes_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitPathBoundingBoxes*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitPathBoundingBoxes" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitPathBoundingBoxes">
-  HitPathBoundingBoxes
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L96"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HitPathBoundingBoxes</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L96"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.IOctreeBasic.html#HelixToolkit_SharpDX_IOctreeBasic_HitPathBoundingBoxes">HitPathBoundingBoxes</a></p>
@@ -593,11 +600,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_IsEmpty_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.IsEmpty*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_IsEmpty_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.IsEmpty*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_IsEmpty" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.IsEmpty">
-  IsEmpty
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1363"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">IsEmpty</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1363"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.IDynamicOctree.html#HelixToolkit_SharpDX_IDynamicOctree_IsEmpty">IsEmpty</a></p>
@@ -625,11 +632,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_IsRoot_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.IsRoot*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_IsRoot_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.IsRoot*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_IsRoot" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.IsRoot">
-  IsRoot
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1342"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">IsRoot</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1342"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.IDynamicOctree.html#HelixToolkit_SharpDX_IDynamicOctree_IsRoot">IsRoot</a></p>
@@ -657,11 +664,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_MIN_SIZE_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.MIN_SIZE*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_MIN_SIZE_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.MIN_SIZE*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_MIN_SIZE" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.MIN_SIZE">
-  MIN_SIZE
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L34"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">MIN_SIZE</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L34"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The minumum size for enclosing region is a 1x1x1 cube.</p>
@@ -689,11 +696,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Objects_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Objects*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Objects_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Objects*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Objects" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Objects">
-  Objects
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L87"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Objects</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L87"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.DynamicOctreeBase-1.html#HelixToolkit_SharpDX_DynamicOctreeBase_1_Objects">Objects</a></p>
@@ -721,11 +728,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Octants_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Octants*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Octants_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Octants*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Octants" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Octants">
-  Octants
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L136"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Octants</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L136"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.IDynamicOctree.html#HelixToolkit_SharpDX_IDynamicOctree_Octants">Octants</a></p>
@@ -753,11 +760,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Parameter_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Parameter*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Parameter_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Parameter*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Parameter" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Parameter">
-  Parameter
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L58"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Parameter</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L58"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.IOctreeBasic.html#HelixToolkit_SharpDX_IOctreeBasic_Parameter">Parameter</a></p>
@@ -785,11 +792,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Parent_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Parent*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Parent_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Parent*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Parent" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Parent">
-  Parent
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L127"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Parent</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L127"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.IDynamicOctree.html#HelixToolkit_SharpDX_IDynamicOctree_Parent">Parent</a></p>
@@ -817,11 +824,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_SelfArray_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.SelfArray*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_SelfArray_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.SelfArray*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_SelfArray" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.SelfArray">
-  SelfArray
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L153"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">SelfArray</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L153"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the self array.</p>
@@ -850,11 +857,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_TreeBuilt_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.TreeBuilt*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_TreeBuilt_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.TreeBuilt*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_TreeBuilt" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.TreeBuilt">
-  TreeBuilt
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L44"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">TreeBuilt</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L44"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.IOctreeBasic.html#HelixToolkit_SharpDX_IOctreeBasic_TreeBuilt">TreeBuilt</a></p>
@@ -886,11 +893,11 @@ Note: if items are outside this region, the region will be automatically resized
 </h2>
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Add_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Add*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Add_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Add*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Add__0_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Add(`0)">
-  Add(T)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L799"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Add(T)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L799"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.DynamicOctreeBase-1.html#HelixToolkit_SharpDX_DynamicOctreeBase_1_Add__0_">Add(T)</a></p>
@@ -923,11 +930,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Add_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Add*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Add_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Add*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Add__0_HelixToolkit_SharpDX_IDynamicOctree__" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Add(`0,HelixToolkit.SharpDX.IDynamicOctree@)">
-  Add(T, out IDynamicOctree?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L809"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Add(T, out IDynamicOctree?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L809"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.DynamicOctreeBase-1.html#HelixToolkit_SharpDX_DynamicOctreeBase_1_Add__0_HelixToolkit_SharpDX_IDynamicOctree__">Add(T, out IDynamicOctree?)</a></p>
@@ -962,11 +969,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_BuildCurretNodeOnly_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.BuildCurretNodeOnly*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_BuildCurretNodeOnly_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.BuildCurretNodeOnly*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_BuildCurretNodeOnly" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.BuildCurretNodeOnly">
-  BuildCurretNodeOnly()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L359"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">BuildCurretNodeOnly()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L359"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -988,11 +995,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_BuildSubTree_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.BuildSubTree*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_BuildSubTree_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.BuildSubTree*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_BuildSubTree" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.BuildSubTree">
-  BuildSubTree()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L430"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">BuildSubTree()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L430"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Build sub tree nodes</p>
@@ -1015,11 +1022,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_BuildTree_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.BuildTree*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_BuildTree_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.BuildTree*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_BuildTree" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.BuildTree">
-  BuildTree()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L257"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">BuildTree()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L257"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Build the octree</p>
@@ -1042,11 +1049,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_BuildTree_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.BuildTree*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_BuildTree_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.BuildTree*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_BuildTree_HelixToolkit_SharpDX_IDynamicOctree_System_Collections_Generic_Stack_System_Collections_Generic_KeyValuePair_System_Int32_HelixToolkit_SharpDX_IDynamicOctree_____" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.BuildTree(HelixToolkit.SharpDX.IDynamicOctree,System.Collections.Generic.Stack{System.Collections.Generic.KeyValuePair{System.Int32,HelixToolkit.SharpDX.IDynamicOctree[]}})">
-  BuildTree(IDynamicOctree, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L275"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">BuildTree(IDynamicOctree, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L275"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1075,11 +1082,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CheckDimension_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CheckDimension*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CheckDimension_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CheckDimension*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CheckDimension" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CheckDimension">
-  CheckDimension()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L407"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">CheckDimension()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L407"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1106,11 +1113,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Clear_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Clear*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Clear_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Clear*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Clear" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Clear">
-  Clear()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L528"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Clear()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L528"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p><a class="xref" href="HelixToolkit.SharpDX.IDynamicOctree.html#HelixToolkit_SharpDX_IDynamicOctree_Clear">Clear()</a></p>
@@ -1133,11 +1140,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CreateNode_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CreateNode*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CreateNode_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CreateNode*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CreateNode_HelixToolkit_Maths_BoundingBox___0_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CreateNode(HelixToolkit.Maths.BoundingBox@,`0)">
-  CreateNode(ref BoundingBox, T)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L250"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">CreateNode(ref BoundingBox, T)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L250"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1171,11 +1178,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CreateNodeWithParent_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CreateNodeWithParent*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CreateNodeWithParent_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CreateNodeWithParent*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CreateNodeWithParent_HelixToolkit_Maths_BoundingBox__System_Collections_Generic_List__0__HelixToolkit_SharpDX_IDynamicOctree_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CreateNodeWithParent(HelixToolkit.Maths.BoundingBox@,System.Collections.Generic.List{`0},HelixToolkit.SharpDX.IDynamicOctree)">
-  CreateNodeWithParent(ref BoundingBox, List&lt;T&gt;, IDynamicOctree)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L243"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">CreateNodeWithParent(ref BoundingBox, List&lt;T&gt;, IDynamicOctree)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L243"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1211,11 +1218,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CreateOctants_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CreateOctants*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CreateOctants_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CreateOctants*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CreateOctants_HelixToolkit_Maths_BoundingBox__System_Single_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CreateOctants(HelixToolkit.Maths.BoundingBox@,System.Single)">
-  CreateOctants(ref BoundingBox, float)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L379"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">CreateOctants(ref BoundingBox, float)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L379"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1249,11 +1256,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CreateOctreeLineModel_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CreateOctreeLineModel*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CreateOctreeLineModel_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CreateOctreeLineModel*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_CreateOctreeLineModel" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.CreateOctreeLineModel">
-  CreateOctreeLineModel()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1372"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">CreateOctreeLineModel()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1372"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the octree line model for debugging or visualize the octree</p>
@@ -1281,11 +1288,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Expand_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Expand*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Expand_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Expand*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Expand_HelixToolkit_SharpDX_IDynamicOctree_System_Numerics_Vector3__HelixToolkit_SharpDX_DynamicOctreeBase__0__CreateNodeDelegate_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Expand(HelixToolkit.SharpDX.IDynamicOctree,System.Numerics.Vector3@,HelixToolkit.SharpDX.DynamicOctreeBase{`0}.CreateNodeDelegate)">
-  Expand(IDynamicOctree, ref Vector3, CreateNodeDelegate)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L969"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Expand(IDynamicOctree, ref Vector3, CreateNodeDelegate)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L969"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Return new root</p>
@@ -1322,11 +1329,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Expand_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Expand*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Expand_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Expand*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Expand_System_Numerics_Vector3__" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Expand(System.Numerics.Vector3@)">
-  Expand(ref Vector3)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L933"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Expand(ref Vector3)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L933"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Return new root</p>
@@ -1359,11 +1366,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItem_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItem*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItem_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItem*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItem__0_System_Int32__" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItem(`0,System.Int32@)">
-  FindChildByItem(T, out int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1101"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindChildByItem(T, out int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1101"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1397,11 +1404,58 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItemBound_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItemBound*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItem_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItem*" data-overload></a>
+
+  <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItem__1___0_HelixToolkit_SharpDX_DynamicOctreeBase___0__System_Collections_Generic_Stack_System_Collections_Generic_KeyValuePair_System_Int32_HelixToolkit_SharpDX_IDynamicOctree_____System_Int32__" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItem``1(``0,HelixToolkit.SharpDX.DynamicOctreeBase{``0},System.Collections.Generic.Stack{System.Collections.Generic.KeyValuePair{System.Int32,HelixToolkit.SharpDX.IDynamicOctree[]}},System.Int32@)">
+    <span dir="auto">FindChildByItem&lt;E&gt;(E, DynamicOctreeBase&lt;E&gt;, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt;, out int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1114"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IDynamicOctree? FindChildByItem&lt;E&gt;(E item, DynamicOctreeBase&lt;E&gt; root, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt; stackCache, out int index)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>item</code> <span class="xref">E</span></dt>
+    <dd></dd>
+    <dt><code>root</code> <a class="xref" href="HelixToolkit.SharpDX.DynamicOctreeBase-1.html">DynamicOctreeBase</a>&lt;E&gt;</dt>
+    <dd></dd>
+    <dt><code>stackCache</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.stack-1">Stack</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="HelixToolkit.SharpDX.IDynamicOctree.html">IDynamicOctree</a>[]&gt;&gt;</dt>
+    <dd></dd>
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HelixToolkit.SharpDX.IDynamicOctree.html">IDynamicOctree</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>E</code></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItemBound_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItemBound*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItemBound__0_HelixToolkit_Maths_BoundingBox__System_Int32__" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItemBound(`0,HelixToolkit.Maths.BoundingBox@,System.Int32@)">
-  FindChildByItemBound(T, ref BoundingBox, out int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1262"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindChildByItemBound(T, ref BoundingBox, out int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1262"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1437,11 +1491,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItemBound_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItemBound*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItemBound_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItemBound*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItemBound__0_System_Int32__" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItemBound(`0,System.Int32@)">
-  FindChildByItemBound(T, out int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1251"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindChildByItemBound(T, out int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1251"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1475,11 +1529,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItemBound_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItemBound*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItemBound_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItemBound*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItemBound__1___0_HelixToolkit_Maths_BoundingBox_System_Func_HelixToolkit_Maths_BoundingBox_HelixToolkit_Maths_BoundingBox___0_System_Boolean__HelixToolkit_SharpDX_DynamicOctreeBase___0__System_Collections_Generic_Stack_System_Collections_Generic_KeyValuePair_System_Int32_HelixToolkit_SharpDX_IDynamicOctree_____System_Int32__" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItemBound``1(``0,HelixToolkit.Maths.BoundingBox,System.Func{HelixToolkit.Maths.BoundingBox,HelixToolkit.Maths.BoundingBox,``0,System.Boolean},HelixToolkit.SharpDX.DynamicOctreeBase{``0},System.Collections.Generic.Stack{System.Collections.Generic.KeyValuePair{System.Int32,HelixToolkit.SharpDX.IDynamicOctree[]}},System.Int32@)">
-  FindChildByItemBound&lt;E&gt;(E, BoundingBox, Func&lt;BoundingBox, BoundingBox, E, bool&gt;, DynamicOctreeBase&lt;E&gt;, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt;, out int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1277"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindChildByItemBound&lt;E&gt;(E, BoundingBox, Func&lt;BoundingBox, BoundingBox, E, bool&gt;, DynamicOctreeBase&lt;E&gt;, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt;, out int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1277"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1526,58 +1580,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItem_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItem*"></a>
-
-  <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindChildByItem__1___0_HelixToolkit_SharpDX_DynamicOctreeBase___0__System_Collections_Generic_Stack_System_Collections_Generic_KeyValuePair_System_Int32_HelixToolkit_SharpDX_IDynamicOctree_____System_Int32__" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindChildByItem``1(``0,HelixToolkit.SharpDX.DynamicOctreeBase{``0},System.Collections.Generic.Stack{System.Collections.Generic.KeyValuePair{System.Int32,HelixToolkit.SharpDX.IDynamicOctree[]}},System.Int32@)">
-  FindChildByItem&lt;E&gt;(E, DynamicOctreeBase&lt;E&gt;, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt;, out int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1114"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static IDynamicOctree? FindChildByItem&lt;E&gt;(E item, DynamicOctreeBase&lt;E&gt; root, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt; stackCache, out int index)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>item</code> <span class="xref">E</span></dt>
-    <dd></dd>
-    <dt><code>root</code> <a class="xref" href="HelixToolkit.SharpDX.DynamicOctreeBase-1.html">DynamicOctreeBase</a>&lt;E&gt;</dt>
-    <dd></dd>
-    <dt><code>stackCache</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.stack-1">Stack</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="HelixToolkit.SharpDX.IDynamicOctree.html">IDynamicOctree</a>[]&gt;&gt;</dt>
-    <dd></dd>
-    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="HelixToolkit.SharpDX.IDynamicOctree.html">IDynamicOctree</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>E</code></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindEnclosingBox_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindEnclosingBox*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindEnclosingBox_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindEnclosingBox*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindEnclosingBox" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindEnclosingBox">
-  FindEnclosingBox()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L481"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindEnclosingBox()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L481"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>This finds the dimensions of the bounding box necessary to tightly enclose all items in the object list.</p>
@@ -1605,11 +1612,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindEnclosingCube_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindEnclosingCube*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindEnclosingCube_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindEnclosingCube*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindEnclosingCube_HelixToolkit_Maths_BoundingBox__" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindEnclosingCube(HelixToolkit.Maths.BoundingBox@)">
-  FindEnclosingCube(ref BoundingBox)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L499"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindEnclosingCube(ref BoundingBox)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L499"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>This finds the smallest enclosing cube which is a power of 2, for all objects in the list.</p>
@@ -1642,11 +1649,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindNearestPointByPointAndSearchRadius_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindNearestPointByPointAndSearchRadius*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindNearestPointByPointAndSearchRadius_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindNearestPointByPointAndSearchRadius*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindNearestPointByPointAndSearchRadius_HelixToolkit_SharpDX_HitTestContext_System_Numerics_Vector3__System_Single_System_Collections_Generic_List_HelixToolkit_SharpDX_HitTestResult___" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindNearestPointByPointAndSearchRadius(HelixToolkit.SharpDX.HitTestContext,System.Numerics.Vector3@,System.Single,System.Collections.Generic.List{HelixToolkit.SharpDX.HitTestResult}@)">
-  FindNearestPointByPointAndSearchRadius(HitTestContext?, ref Vector3, float, ref List&lt;HitTestResult&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1332"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindNearestPointByPointAndSearchRadius(HitTestContext?, ref Vector3, float, ref List&lt;HitTestResult&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1332"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1684,11 +1691,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindNearestPointBySphere_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindNearestPointBySphere*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindNearestPointBySphere_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindNearestPointBySphere*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindNearestPointBySphere_HelixToolkit_SharpDX_HitTestContext_HelixToolkit_Maths_BoundingSphere__System_Collections_Generic_List_HelixToolkit_SharpDX_HitTestResult___" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindNearestPointBySphere(HelixToolkit.SharpDX.HitTestContext,HelixToolkit.Maths.BoundingSphere@,System.Collections.Generic.List{HelixToolkit.SharpDX.HitTestResult}@)">
-  FindNearestPointBySphere(HitTestContext?, ref BoundingSphere, ref List&lt;HitTestResult&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L690"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindNearestPointBySphere(HitTestContext?, ref BoundingSphere, ref List&lt;HitTestResult&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L690"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1724,11 +1731,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindNearestPointBySphereExcludeChild_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindNearestPointBySphereExcludeChild*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindNearestPointBySphereExcludeChild_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindNearestPointBySphereExcludeChild*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindNearestPointBySphereExcludeChild_HelixToolkit_SharpDX_HitTestContext_HelixToolkit_Maths_BoundingSphere__System_Collections_Generic_List_HelixToolkit_SharpDX_HitTestResult___System_Boolean__" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindNearestPointBySphereExcludeChild(HelixToolkit.SharpDX.HitTestContext,HelixToolkit.Maths.BoundingSphere@,System.Collections.Generic.List{HelixToolkit.SharpDX.HitTestResult}@,System.Boolean@)">
-  FindNearestPointBySphereExcludeChild(HitTestContext?, ref BoundingSphere, ref List&lt;HitTestResult&gt;, ref bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L792"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindNearestPointBySphereExcludeChild(HitTestContext?, ref BoundingSphere, ref List&lt;HitTestResult&gt;, ref bool)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L792"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Find nearest point by sphere on current node only.</p>
@@ -1767,11 +1774,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindNearestPointFromPoint_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindNearestPointFromPoint*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindNearestPointFromPoint_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindNearestPointFromPoint*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindNearestPointFromPoint_HelixToolkit_SharpDX_HitTestContext_System_Numerics_Vector3__System_Collections_Generic_List_HelixToolkit_SharpDX_HitTestResult___System_Single_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindNearestPointFromPoint(HelixToolkit.SharpDX.HitTestContext,System.Numerics.Vector3@,System.Collections.Generic.List{HelixToolkit.SharpDX.HitTestResult}@,System.Single)">
-  FindNearestPointFromPoint(HitTestContext?, ref Vector3, ref List&lt;HitTestResult&gt;?, float)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L738"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindNearestPointFromPoint(HitTestContext?, ref Vector3, ref List&lt;HitTestResult&gt;?, float)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L738"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1809,11 +1816,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindRoot_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindRoot*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindRoot_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindRoot*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindRoot_HelixToolkit_SharpDX_IDynamicOctree_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindRoot(HelixToolkit.SharpDX.IDynamicOctree)">
-  FindRoot(IDynamicOctree)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1316"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindRoot(IDynamicOctree)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1316"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1845,11 +1852,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindSmallestNodeContainsBoundingBox_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindSmallestNodeContainsBoundingBox*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindSmallestNodeContainsBoundingBox_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindSmallestNodeContainsBoundingBox*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_FindSmallestNodeContainsBoundingBox_HelixToolkit_Maths_BoundingBox___0_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.FindSmallestNodeContainsBoundingBox(HelixToolkit.Maths.BoundingBox@,`0)">
-  FindSmallestNodeContainsBoundingBox(ref BoundingBox, T)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1072"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindSmallestNodeContainsBoundingBox(ref BoundingBox, T)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1072"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1883,11 +1890,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_GetBoundingBoxFromItem_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.GetBoundingBoxFromItem*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_GetBoundingBoxFromItem_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.GetBoundingBoxFromItem*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_GetBoundingBoxFromItem__0_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.GetBoundingBoxFromItem(`0)">
-  GetBoundingBoxFromItem(T)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L476"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetBoundingBoxFromItem(T)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L476"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1919,11 +1926,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTest_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTest*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTest_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTest*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTest_HelixToolkit_SharpDX_HitTestContext_System_Object_HelixToolkit_SharpDX_Geometry3D_System_Numerics_Matrix4x4_System_Boolean_System_Collections_Generic_List_HelixToolkit_SharpDX_HitTestResult___" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTest(HelixToolkit.SharpDX.HitTestContext,System.Object,HelixToolkit.SharpDX.Geometry3D,System.Numerics.Matrix4x4,System.Boolean,System.Collections.Generic.List{HelixToolkit.SharpDX.HitTestResult}@)">
-  HitTest(HitTestContext?, object?, Geometry3D?, Matrix4x4, bool, ref List&lt;HitTestResult&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L560"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HitTest(HitTestContext?, object?, Geometry3D?, Matrix4x4, bool, ref List&lt;HitTestResult&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L560"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1971,11 +1978,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTest_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTest*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTest_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTest*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTest_HelixToolkit_SharpDX_HitTestContext_System_Object_HelixToolkit_SharpDX_Geometry3D_System_Numerics_Matrix4x4_System_Boolean_System_Collections_Generic_List_HelixToolkit_SharpDX_HitTestResult___System_Single_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTest(HelixToolkit.SharpDX.HitTestContext,System.Object,HelixToolkit.SharpDX.Geometry3D,System.Numerics.Matrix4x4,System.Boolean,System.Collections.Generic.List{HelixToolkit.SharpDX.HitTestResult}@,System.Single)">
-  HitTest(HitTestContext?, object?, Geometry3D?, Matrix4x4, bool, ref List&lt;HitTestResult&gt;, float)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L593"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HitTest(HitTestContext?, object?, Geometry3D?, Matrix4x4, bool, ref List&lt;HitTestResult&gt;, float)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L593"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2019,11 +2026,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTest_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTest*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTest_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTest*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTest_HelixToolkit_SharpDX_HitTestContext_System_Object_HelixToolkit_SharpDX_Geometry3D_System_Numerics_Matrix4x4_System_Collections_Generic_List_HelixToolkit_SharpDX_HitTestResult___" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTest(HelixToolkit.SharpDX.HitTestContext,System.Object,HelixToolkit.SharpDX.Geometry3D,System.Numerics.Matrix4x4,System.Collections.Generic.List{HelixToolkit.SharpDX.HitTestResult}@)">
-  HitTest(HitTestContext?, object?, Geometry3D?, Matrix4x4, ref List&lt;HitTestResult&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L546"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HitTest(HitTestContext?, object?, Geometry3D?, Matrix4x4, ref List&lt;HitTestResult&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L546"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2063,11 +2070,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTest_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTest*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTest_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTest*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTest_HelixToolkit_SharpDX_HitTestContext_System_Object_HelixToolkit_SharpDX_Geometry3D_System_Numerics_Matrix4x4_System_Collections_Generic_List_HelixToolkit_SharpDX_HitTestResult___System_Single_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTest(HelixToolkit.SharpDX.HitTestContext,System.Object,HelixToolkit.SharpDX.Geometry3D,System.Numerics.Matrix4x4,System.Collections.Generic.List{HelixToolkit.SharpDX.HitTestResult}@,System.Single)">
-  HitTest(HitTestContext?, object?, Geometry3D?, Matrix4x4, ref List&lt;HitTestResult&gt;, float)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L576"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HitTest(HitTestContext?, object?, Geometry3D?, Matrix4x4, ref List&lt;HitTestResult&gt;, float)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L576"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2109,11 +2116,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTestCurrentNodeExcludeChild_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTestCurrentNodeExcludeChild*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTestCurrentNodeExcludeChild_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTestCurrentNodeExcludeChild*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_HitTestCurrentNodeExcludeChild_HelixToolkit_SharpDX_HitTestContext_System_Object_HelixToolkit_SharpDX_Geometry3D_System_Numerics_Matrix4x4_HelixToolkit_Maths_Ray__System_Collections_Generic_List_HelixToolkit_SharpDX_HitTestResult___System_Boolean__System_Single_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.HitTestCurrentNodeExcludeChild(HelixToolkit.SharpDX.HitTestContext,System.Object,HelixToolkit.SharpDX.Geometry3D,System.Numerics.Matrix4x4,HelixToolkit.Maths.Ray@,System.Collections.Generic.List{HelixToolkit.SharpDX.HitTestResult}@,System.Boolean@,System.Single)">
-  HitTestCurrentNodeExcludeChild(HitTestContext?, object?, Geometry3D?, Matrix4x4, ref Ray, ref List&lt;HitTestResult&gt;, ref bool, float)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L680"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HitTestCurrentNodeExcludeChild(HitTestContext?, object?, Geometry3D?, Matrix4x4, ref Ray, ref List&lt;HitTestResult&gt;, ref bool, float)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L680"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Hit test for current node.</p>
@@ -2160,11 +2167,49 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_IsContains_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.IsContains*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_IsContains_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.IsContains*" data-overload></a>
+
+  <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_IsContains_HelixToolkit_Maths_BoundingBox__0_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.IsContains(HelixToolkit.Maths.BoundingBox,`0)">
+    <span dir="auto">IsContains(BoundingBox, T)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L912"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected bool IsContains(BoundingBox source, T targetObj)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>source</code> <a class="xref" href="HelixToolkit.Maths.BoundingBox.html">BoundingBox</a></dt>
+    <dd></dd>
+    <dt><code>targetObj</code> <span class="xref">T</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_IsContains_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.IsContains*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_IsContains_HelixToolkit_Maths_BoundingBox_HelixToolkit_Maths_BoundingBox__0_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.IsContains(HelixToolkit.Maths.BoundingBox,HelixToolkit.Maths.BoundingBox,`0)">
-  IsContains(BoundingBox, BoundingBox, T)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L924"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">IsContains(BoundingBox, BoundingBox, T)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L924"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2200,49 +2245,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_IsContains_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.IsContains*"></a>
-
-  <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_IsContains_HelixToolkit_Maths_BoundingBox__0_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.IsContains(HelixToolkit.Maths.BoundingBox,`0)">
-  IsContains(BoundingBox, T)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L912"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">protected bool IsContains(BoundingBox source, T targetObj)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>source</code> <a class="xref" href="HelixToolkit.Maths.BoundingBox.html">BoundingBox</a></dt>
-    <dd></dd>
-    <dt><code>targetObj</code> <span class="xref">T</span></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_PushExistingToChild_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.PushExistingToChild*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_PushExistingToChild_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.PushExistingToChild*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_PushExistingToChild_HelixToolkit_SharpDX_DynamicOctreeBase__0__System_Int32_System_Func_HelixToolkit_Maths_BoundingBox__0_System_Boolean__HelixToolkit_SharpDX_DynamicOctreeBase__0__CreateNodeDelegate_HelixToolkit_SharpDX_IDynamicOctree__" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.PushExistingToChild(HelixToolkit.SharpDX.DynamicOctreeBase{`0},System.Int32,System.Func{HelixToolkit.Maths.BoundingBox,`0,System.Boolean},HelixToolkit.SharpDX.DynamicOctreeBase{`0}.CreateNodeDelegate,HelixToolkit.SharpDX.IDynamicOctree@)">
-  PushExistingToChild(DynamicOctreeBase&lt;T&gt;, int, Func&lt;BoundingBox, T, bool&gt;, CreateNodeDelegate, out IDynamicOctree?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L870"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">PushExistingToChild(DynamicOctreeBase&lt;T&gt;, int, Func&lt;BoundingBox, T, bool&gt;, CreateNodeDelegate, out IDynamicOctree?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L870"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Push existing item into child</p>
@@ -2284,11 +2291,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_PushExistingToChild_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.PushExistingToChild*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_PushExistingToChild_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.PushExistingToChild*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_PushExistingToChild_System_Int32_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.PushExistingToChild(System.Int32)">
-  PushExistingToChild(int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L838"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">PushExistingToChild(int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L838"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Push one of object belongs to current node into its child octant</p>
@@ -2321,11 +2328,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_PushExistingToChild_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.PushExistingToChild*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_PushExistingToChild_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.PushExistingToChild*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_PushExistingToChild_System_Int32_HelixToolkit_SharpDX_IDynamicOctree__" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.PushExistingToChild(System.Int32,HelixToolkit.SharpDX.IDynamicOctree@)">
-  PushExistingToChild(int, out IDynamicOctree?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L848"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">PushExistingToChild(int, out IDynamicOctree?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L848"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Push one of object belongs to current node into its child octant</p>
@@ -2360,11 +2367,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveAt_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveAt*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveAt_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveAt*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveAt_System_Int32_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveAt(System.Int32)">
-  RemoveAt(int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1198"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">RemoveAt(int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1198"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2396,11 +2403,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveByBound_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveByBound*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveByBound_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveByBound*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveByBound__0_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveByBound(`0)">
-  RemoveByBound(T)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1165"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">RemoveByBound(T)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1165"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2432,11 +2439,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveByBound_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveByBound*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveByBound_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveByBound*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveByBound__0_HelixToolkit_Maths_BoundingBox__" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveByBound(`0,HelixToolkit.Maths.BoundingBox@)">
-  RemoveByBound(T, ref BoundingBox)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1134"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">RemoveByBound(T, ref BoundingBox)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1134"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2470,11 +2477,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveChild_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveChild*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveChild_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveChild*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveChild_HelixToolkit_SharpDX_IDynamicOctree_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveChild(HelixToolkit.SharpDX.IDynamicOctree)">
-  RemoveChild(IDynamicOctree)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1229"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">RemoveChild(IDynamicOctree)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1229"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2501,11 +2508,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveSafe_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveSafe*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveSafe_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveSafe*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveSafe__0_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveSafe(`0)">
-  RemoveSafe(T)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1175"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">RemoveSafe(T)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1175"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2537,11 +2544,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveSelf_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveSelf*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveSelf_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveSelf*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_RemoveSelf" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.RemoveSelf">
-  RemoveSelf()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1214"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">RemoveSelf()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1214"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2563,11 +2570,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Shrink_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Shrink*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Shrink_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Shrink*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Shrink" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Shrink">
-  Shrink()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1028"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Shrink()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1028"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Shrink the root bound to contains all items inside, return new root</p>
@@ -2595,11 +2602,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Shrink_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Shrink*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Shrink_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Shrink*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Shrink_HelixToolkit_SharpDX_IDynamicOctree_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Shrink(HelixToolkit.SharpDX.IDynamicOctree)">
-  Shrink(IDynamicOctree)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1037"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Shrink(IDynamicOctree)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L1037"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Shrink the root bound to contains all items inside</p>
@@ -2632,11 +2639,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_SigBit_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.SigBit*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_SigBit_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.SigBit*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_SigBit_System_Int32_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.SigBit(System.Int32)">
-  SigBit(int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L512"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">SigBit(int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L512"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2668,11 +2675,11 @@ Note: if items are outside this region, the region will be automatically resized
 
 
 
-  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_TreeTraversal_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.TreeTraversal*"></a>
+  <a id="HelixToolkit_SharpDX_DynamicOctreeBase_1_TreeTraversal_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.TreeTraversal*" data-overload></a>
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_TreeTraversal_HelixToolkit_SharpDX_IDynamicOctree_System_Collections_Generic_Stack_System_Collections_Generic_KeyValuePair_System_Int32_HelixToolkit_SharpDX_IDynamicOctree_____System_Func_HelixToolkit_SharpDX_IDynamicOctree_System_Boolean__System_Action_HelixToolkit_SharpDX_IDynamicOctree__System_Func_System_Boolean__System_Boolean_" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.TreeTraversal(HelixToolkit.SharpDX.IDynamicOctree,System.Collections.Generic.Stack{System.Collections.Generic.KeyValuePair{System.Int32,HelixToolkit.SharpDX.IDynamicOctree[]}},System.Func{HelixToolkit.SharpDX.IDynamicOctree,System.Boolean},System.Action{HelixToolkit.SharpDX.IDynamicOctree},System.Func{System.Boolean},System.Boolean)">
-  TreeTraversal(IDynamicOctree, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt;, Func&lt;IDynamicOctree, bool&gt;?, Action&lt;IDynamicOctree&gt;, Func&lt;bool&gt;?, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L296"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">TreeTraversal(IDynamicOctree, Stack&lt;KeyValuePair&lt;int, IDynamicOctree[]&gt;&gt;, Func&lt;IDynamicOctree, bool&gt;?, Action&lt;IDynamicOctree&gt;, Func&lt;bool&gt;?, bool)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L296"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Common function to traverse the tree</p>
@@ -2716,8 +2723,8 @@ Note: if items are outside this region, the region will be automatically resized
 
 
   <h3 id="HelixToolkit_SharpDX_DynamicOctreeBase_1_Hit" data-uid="HelixToolkit.SharpDX.DynamicOctreeBase`1.Hit">
-  Hit
-  <a class="header-action link-secondary" title="View source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L30"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Hit</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.SharpDX/Utilities/Octrees/DynamicOctreeBase.cs/#L30"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
