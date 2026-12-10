@@ -901,41 +901,17 @@ namespace HelixToolkit.Maths
             //Reference: Page 207
 
             Vector3 direction = Vector3.Cross(plane1.Normal, plane2.Normal);
-
-
-            //If direction is the zero vector, the planes are parallel and possibly
-            //coincident. It is not an intersection. The dot product will tell us.
             float denominator = Vector3.Dot(direction, direction);
-            
-
-            //We assume the planes are normalized, therefore the denominator
-            //only serves as a parallel and coincident check. Otherwise we need
-            //to divide the point by the denominator.
             if (MathUtil.IsZero(denominator))
             {
                 line = new Ray();
                 return false;
             }
 
-
-            Vector3 temp = plane1.D * plane2.Normal - plane2.D * plane1.Normal;
-            Vector3 point = Vector3.Cross(temp, direction);
-
-            line.Position = point;
+            Vector3 offset = plane2.D * plane1.Normal - plane1.D * plane2.Normal;
+            line.Position = Vector3.Cross(offset, direction) / denominator;
             line.Direction = Vector3.Normalize(direction);
-
             return true;
-
-            //var dir = Vector3.Cross(p1.Normal, p2.Normal);
-            //float det = Vector3.Dot(dir, dir);
-            //if (Math.Abs(det) > float.Epsilon)
-            //{
-            //    var p = (Vector3.Cross(dir, p2.Normal) * p1.D + Vector3.Cross(p1.Normal, dir) * p2.D) / det;
-            //    intersection = new Ray(p, dir);
-            //    return true;
-            //}
-            //intersection = default;
-            //return false;
         }
 
         /// <summary>
