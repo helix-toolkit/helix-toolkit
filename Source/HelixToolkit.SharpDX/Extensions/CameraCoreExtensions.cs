@@ -65,10 +65,11 @@ public static class CameraCoreExtensions
         var corners = boundingBox.GetCorners();
 
         var frustum = camera.CreateFrustum(aspectRatio);
-        var leftNormal = frustum.Left.Normal;
-        var rightNormal = frustum.Right.Normal;
-        var topNormal = frustum.Top.Normal;
-        var bottomNormal = frustum.Bottom.Normal;
+        // The corner against each frustum plane is farthest along its outward normal.
+        var leftNormal = -frustum.Left.Normal;
+        var rightNormal = -frustum.Right.Normal;
+        var topNormal = -frustum.Top.Normal;
+        var bottomNormal = -frustum.Bottom.Normal;
 
         int leftMostPoint = -1, rightMostPoint = -1, topMostPoint = -1, bottomMostPoint = -1;
         for (int i = 0; i < corners.Length; i++)
