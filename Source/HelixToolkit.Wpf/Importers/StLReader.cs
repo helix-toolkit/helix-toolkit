@@ -307,7 +307,12 @@ public sealed class StLReader : ModelReader
         while (true)
         {
             var line = reader.ReadLine();
-            if (string.IsNullOrEmpty(line))
+            if (line == null)
+            {
+                throw new FileFormatException("Unexpected end of file.");
+            }
+
+            if (line.Length == 0)
             {
                 continue;
             }
