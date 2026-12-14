@@ -97,12 +97,19 @@ public sealed class OITDepthPeeling : RenderCore
             if (ExternRenderParameter.IsMSAATexture)
             {
 
-                deviceContext.ResolveSubresource(ExternRenderParameter.RenderTargetView[0].Resource, 0, backBlendingTarget.Resource, 0, Format.B8G8R8A8_UNorm);
+                // ResourceView.Resource acquires an owned reference; the proxy resource is borrowed.
+                using (var sourceResource = ExternRenderParameter.RenderTargetView[0].Resource)
+                {
+                    deviceContext.ResolveSubresource(sourceResource, 0, backBlendingTarget.Resource, 0, Format.B8G8R8A8_UNorm);
+                }
             }
             else
             {
 
-                deviceContext.CopyResource(ExternRenderParameter.RenderTargetView[0].Resource, backBlendingTarget.Resource);
+                using (var sourceResource = ExternRenderParameter.RenderTargetView[0].Resource)
+                {
+                    deviceContext.CopyResource(sourceResource, backBlendingTarget.Resource);
+                }
             }
         }
         else
