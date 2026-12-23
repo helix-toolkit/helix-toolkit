@@ -75,6 +75,30 @@ public class ExporterTests
     }
 
     /// <summary>
+    /// Creates a triangle with corners at 0 and 1, moved by 2 along the x axis, in a group scaled by 10.
+    /// </summary>
+    /// <returns>The group. Its bounds are 20 to 30 along the x axis and 0 to 10 along the y axis.</returns>
+    protected static Model3DGroup CreateTransformedModel()
+    {
+        var model = new GeometryModel3D
+        {
+            Geometry = new MeshGeometry3D
+            {
+                Positions = { new Point3D(0, 0, 0), new Point3D(1, 0, 0), new Point3D(0, 1, 0) },
+                TriangleIndices = { 0, 1, 2 }
+            },
+            Material = Materials.Green,
+            Transform = new TranslateTransform3D(2, 0, 0)
+        };
+
+        return new Model3DGroup
+        {
+            Children = { model },
+            Transform = new ScaleTransform3D(10, 10, 10)
+        };
+    }
+
+    /// <summary>
     /// Validates the specified XML file against a XSL schema.
     /// </summary>
     /// <param name="path">The path.</param>

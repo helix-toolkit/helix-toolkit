@@ -110,7 +110,7 @@ public abstract class Exporter<T> : IExporter
     /// </summary>
     /// <param name="writer">The writer.</param>
     /// <param name="model">The model.</param>
-    /// <param name="inheritedTransform">The inherited transform.</param>
+    /// <param name="inheritedTransform">The inherited transform. It already includes the transform of the model itself.</param>
     protected virtual void ExportModel(T writer, GeometryModel3D model, Transform3D inheritedTransform)
     {
     }

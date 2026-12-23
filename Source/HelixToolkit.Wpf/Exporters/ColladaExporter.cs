@@ -568,8 +568,7 @@ public sealed class ColladaExporter : Exporter<XmlWriter>
         writer.WriteStartElement("node");
         writer.WriteAttributeString("id", instanceId);
         writer.WriteAttributeString("name", instanceId);
-        var totalTransform = Transform3DHelper.CombineTransform(transform, gm.Transform);
-        this.WriteMatrix(writer, "matrix", totalTransform.Value);
+        this.WriteMatrix(writer, "matrix", transform.Value);
         writer.WriteStartElement("instance_node");
         writer.WriteAttributeString("url", "#" + nodeId);
         writer.WriteEndElement(); // instance node

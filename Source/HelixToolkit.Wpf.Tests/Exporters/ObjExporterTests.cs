@@ -297,6 +297,31 @@ f 1/1 2/2 3/3
         ClassicAssert.AreEqual(originalMesh.Normals[0], modelMesh.Normals[0]);
     }
 
+    [Test]
+    public void Export_ModelWithTransform_TransformIsAppliedOnce()
+    {
+        var group = CreateTransformedModel();
+        var exporter = new ObjExporter { MaterialsFile = "model.mtl", FileCreator = _ => new MemoryStream() };
+
+        byte[] buffer;
+
+        using (var memory = new MemoryStream())
+        {
+            exporter.Export(group, memory);
+            buffer = memory.ToArray();
+        }
+
+        Model3DGroup modelGroup;
+
+        using (var memory = new MemoryStream(buffer))
+        {
+            modelGroup = new ObjReader().Read(memory);
+        }
+
+        ClassicAssert.AreEqual(new Rect3D(20, 0, 0, 10, 10, 0), group.Bounds);
+        ClassicAssert.AreEqual(group.Bounds, modelGroup.Bounds);
+    }
+
     private static void DeleteFileWithoutException(string path)
     {
         try
