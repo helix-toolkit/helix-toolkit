@@ -622,16 +622,12 @@ public sealed class KerkytheaExporter : Exporter<KerkytheaExporter.KerkytheaWrit
             this.ExportMaterial(writer, g.Material);
         }
 
-        var tg = new Transform3DGroup();
-        tg.Children.Add(g.Transform);
-        tg.Children.Add(transform);
-
         if (mesh.TextureCoordinates != null)
         {
             this.ExportMapChannel(writer, mesh);
         }
 
-        writer.WriteTransform("Frame", tg.Value);
+        writer.WriteTransform("Frame", transform.Value);
 
         writer.WriteParameter("Enabled", true);
         writer.WriteParameter("Visible", true);

@@ -291,7 +291,7 @@ public sealed class ObjExporter : Exporter<ObjExporter.ObjWriters>
         }
 
         var mesh = model.Geometry as MeshGeometry3D;
-        this.ExportMesh(writer.ObjWriter, mesh, Transform3DHelper.CombineTransform(transform, model.Transform));
+        this.ExportMesh(writer.ObjWriter, mesh, transform);
     }
 
     /// <summary>

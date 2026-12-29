@@ -1,6 +1,8 @@
 ﻿using NUnit.Framework;
 using System.Diagnostics.CodeAnalysis;
 using System.IO;
+using System.Windows.Media.Media3D;
+using System.Xml.Linq;
 using System.Xml.Schema;
 
 namespace HelixToolkit.Wpf.Tests.Exporters;
@@ -49,6 +51,23 @@ public class ColladaExporterTests : ExporterTests
             if (File.Exists(temp))
                 File.Delete(temp);
         }
+    }
+
+    [Test]
+    public void Export_ModelWithTransform_TransformIsAppliedOnce()
+    {
+        byte[] buffer;
+
+        using (var memory = new MemoryStream())
+        {
+            this.ExportModel(new ColladaExporter(), memory, () => new ModelVisual3D { Content = CreateTransformedModel() });
+            buffer = memory.ToArray();
+        }
+
+        using var input = new MemoryStream(buffer);
+        var matrix = XDocument.Load(input).Descendants().Single(e => e.Name.LocalName == "matrix");
+
+        Assert.That(matrix.Value, Is.EqualTo("10 0 0 20 0 10 0 0 0 0 10 0 0 0 0 1"));
     }
 
     private string? Validate(string path)
