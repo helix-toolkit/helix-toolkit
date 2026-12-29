@@ -72,6 +72,35 @@ public class ObjExporterTests : ExporterTests
     }
 
     [Test]
+    public void Export_AbsoluteMaterialsFile_MaterialIsFoundWhenReadingBack()
+    {
+        string temp = Path.GetTempFileName();
+        string path = temp + "temp.obj";
+        string mtlPath = temp + "temp.mtl";
+
+        try
+        {
+            var e = new ObjExporter { MaterialsFile = mtlPath };
+            using (var stream = File.Create(path))
+            {
+                this.ExportSimpleModel(e, stream);
+            }
+
+            Assert.That(File.ReadLines(path).First(), Is.EqualTo("mtllib ./" + Path.GetFileName(mtlPath)));
+
+            var reader = new ObjReader();
+            reader.Read(path);
+            Assert.That(reader.Materials.Keys, Is.EqualTo(new[] { "mat1" }));
+        }
+        finally
+        {
+            DeleteFileWithoutException(path);
+            DeleteFileWithoutException(mtlPath);
+            DeleteFileWithoutException(temp);
+        }
+    }
+
+    [Test]
     public void Export_BoxWithGradientTexture_TextureExportedAsPng()
     {
         string temp = Path.GetTempFileName();
