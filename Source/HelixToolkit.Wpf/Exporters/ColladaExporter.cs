@@ -16,6 +16,11 @@ namespace HelixToolkit.Wpf;
 public sealed class ColladaExporter : Exporter<XmlWriter>
 {
     /// <summary>
+    /// The symbol that connects the triangles of a mesh to the material of a node.
+    /// </summary>
+    private const string MaterialSymbol = "material";
+
+    /// <summary>
     /// The effect dictionary.
     /// </summary>
     private readonly Dictionary<Material, string> effects = new Dictionary<Material, string>();
@@ -86,7 +91,11 @@ public sealed class ColladaExporter : Exporter<XmlWriter>
         writer.WriteEndElement();
 
         writer.WriteStartElement("library_effects");
-        viewport.Children.Traverse<GeometryModel3D>((gm, t) => this.ExportEffect(writer, gm));
+        foreach (var material in this.effects.Keys)
+        {
+            this.ExportEffect(writer, material);
+        }
+
         writer.WriteEndElement();
 
         // writer.WriteStartElement("library_cameras");
@@ -256,7 +265,7 @@ public sealed class ColladaExporter : Exporter<XmlWriter>
         writer.WriteStartElement("bind_material");
         writer.WriteStartElement("technique_common");
         writer.WriteStartElement("instance_material");
-        writer.WriteAttributeString("symbol", "Material2");
+        writer.WriteAttributeString("symbol", MaterialSymbol);
         writer.WriteAttributeString("target", "#" + materialId);
         writer.WriteStartElement("bind_vertex_input");
         writer.WriteAttributeString("semantic", "UVSET0");
@@ -270,28 +279,12 @@ public sealed class ColladaExporter : Exporter<XmlWriter>
     }
 
     /// <summary>
-    /// Exports the effect of the specified model.
-    /// </summary>
-    /// <param name="writer">The writer.</param>
-    /// <param name="model">The model.</param>
-    private void ExportEffect(XmlWriter writer, GeometryModel3D model)
-    {
-        this.ExportEffect(writer, model.Material);
-        this.ExportEffect(writer, model.BackMaterial);
-    }
-
-    /// <summary>
     /// Exports the effect of the specified material.
     /// </summary>
     /// <param name="writer">The writer.</param>
     /// <param name="m">The material.</param>
     private void ExportEffect(XmlWriter writer, Material m)
     {
-        if (m == null)
-        {
-            return;
-        }
-
         string id = this.effects[m];
         writer.WriteStartElement("effect");
         writer.WriteAttributeString("id", id);
@@ -304,19 +297,19 @@ public sealed class ColladaExporter : Exporter<XmlWriter>
         var emissiveMaterial = MaterialHelper.GetFirst<EmissiveMaterial>(m);
         if (emissiveMaterial != null)
         {
-            this.WritePhongMaterial(writer, "emission", emissiveMaterial.Color);
+            this.WritePhongMaterial(writer, "emission", this.GetColor(emissiveMaterial.Brush, emissiveMaterial.Color));
         }
 
         var diffuseMaterial = MaterialHelper.GetFirst<DiffuseMaterial>(m);
         if (diffuseMaterial != null)
         {
-            this.WritePhongMaterial(writer, "diffuse", diffuseMaterial.Color);
+            this.WritePhongMaterial(writer, "diffuse", this.GetColor(diffuseMaterial.Brush, diffuseMaterial.Color));
         }
 
         var specularMaterial = MaterialHelper.GetFirst<SpecularMaterial>(m);
         if (specularMaterial != null)
         {
-            this.WritePhongMaterial(writer, "specular", specularMaterial.Color);
+            this.WritePhongMaterial(writer, "specular", this.GetColor(specularMaterial.Brush, specularMaterial.Color));
         }
 
         writer.WriteEndElement(); // phong
@@ -341,14 +334,15 @@ public sealed class ColladaExporter : Exporter<XmlWriter>
             ThrowHelper.ThrowInvalidOperationException("Model is not a MeshGeometry3D.");
         }
 
-        writer.WriteStartElement("geometry");
-        writer.WriteStartElement("mesh");
-
-        // write positions
         int id = this.geometries.Count;
         string meshId = "mesh" + id;
         this.geometries.Add(mg, meshId);
 
+        writer.WriteStartElement("geometry");
+        writer.WriteAttributeString("id", meshId);
+        writer.WriteStartElement("mesh");
+
+        // write positions
         writer.WriteStartElement("source");
         string positionsId = "p" + id;
         writer.WriteAttributeString("id", positionsId);
@@ -403,8 +397,8 @@ public sealed class ColladaExporter : Exporter<XmlWriter>
         writer.WriteEndElement(); // vertices
 
         writer.WriteStartElement("triangles");
-        writer.WriteAttributeString("count", mg.TriangleIndices.Count.ToString(CultureInfo.InvariantCulture));
-        writer.WriteAttributeString("material", "xx");
+        writer.WriteAttributeString("count", (mg.TriangleIndices.Count / 3).ToString(CultureInfo.InvariantCulture));
+        writer.WriteAttributeString("material", MaterialSymbol);
         writer.WriteStartElement("input");
         writer.WriteAttributeString("offset", "0");
         writer.WriteAttributeString("semantic", "VERTEX");
@@ -490,8 +484,7 @@ public sealed class ColladaExporter : Exporter<XmlWriter>
     /// <param name="model">The model.</param>
     private void ExportMaterial(XmlWriter writer, GeometryModel3D model)
     {
-        this.ExportMaterial(writer, model.Material);
-        this.ExportMaterial(writer, model.BackMaterial);
+        this.ExportMaterial(writer, model.Material ?? model.BackMaterial);
     }
 
     /// <summary>
@@ -542,14 +535,11 @@ public sealed class ColladaExporter : Exporter<XmlWriter>
         writer.WriteAttributeString("id", nodeId);
         writer.WriteAttributeString("name", nodeId);
 
-        if (gm.Material != null && this.materials.TryGetValue(gm.Material, out string? frontMaterialId))
+        // Collada has no material for the back side, and a second instance of the same mesh is rejected by some readers.
+        var material = gm.Material ?? gm.BackMaterial;
+        if (material != null)
         {
-            this.BindMaterial(writer, geometryId, frontMaterialId);
-        }
-
-        if (gm.BackMaterial != null && this.materials.TryGetValue(gm.BackMaterial, out string? backMaterialId))
-        {
-            this.BindMaterial(writer, geometryId, backMaterialId);
+            this.BindMaterial(writer, geometryId, this.materials[material]);
         }
 
         writer.WriteEndElement(); // node
@@ -576,6 +566,17 @@ public sealed class ColladaExporter : Exporter<XmlWriter>
     }
 
     /// <summary>
+    /// Gets the color of the specified brush.
+    /// </summary>
+    /// <param name="brush">The brush.</param>
+    /// <param name="defaultColor">The color to use if the brush is not a <see cref="SolidColorBrush"/>.</param>
+    /// <returns>The color.</returns>
+    private Color GetColor(Brush brush, Color defaultColor)
+    {
+        return brush is SolidColorBrush scb ? scb.Color : defaultColor;
+    }
+
+    /// <summary>
     /// Writes the specified color.
     /// </summary>
     /// <param name="writer">The writer.</param>
@@ -597,7 +598,7 @@ public sealed class ColladaExporter : Exporter<XmlWriter>
     }
 
     /// <summary>
-    /// Writes the specified element matrix.
+    /// Writes the specified element matrix. The translation is in the last column, so the matrix is transposed.
     /// </summary>
     /// <param name="writer">The writer.</param>
     /// <param name="name">The name of the element.</param>
@@ -608,15 +609,15 @@ public sealed class ColladaExporter : Exporter<XmlWriter>
             CultureInfo.InvariantCulture,
             "{0} {1} {2} {3} {4} {5} {6} {7} {8} {9} {10} {11} {12} {13} {14} {15}",
             m.M11,
-            m.M12,
-            m.M13,
-            m.OffsetX,
             m.M21,
-            m.M22,
-            m.M23,
-            m.OffsetY,
             m.M31,
+            m.OffsetX,
+            m.M12,
+            m.M22,
             m.M32,
+            m.OffsetY,
+            m.M13,
+            m.M23,
             m.M33,
             m.OffsetZ,
             0,
