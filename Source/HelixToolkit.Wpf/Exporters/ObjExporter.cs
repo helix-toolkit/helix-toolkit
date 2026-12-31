@@ -91,7 +91,8 @@ public sealed class ObjExporter : Exporter<ObjExporter.ObjWriters>
     /// Gets or sets the materials file.
     /// </summary>
     /// <value>
-    /// The materials file.
+    /// The materials file. If this is an absolute path, only the file name is written to the .obj file,
+    /// so both files should be in the same folder.
     /// </value>
     public string? MaterialsFile { get; set; }
 
@@ -248,7 +249,9 @@ public sealed class ObjExporter : Exporter<ObjExporter.ObjWriters>
             writer.WriteLine("# {0}", this.Comment);
         }
 
-        writer.WriteLine("mtllib ./" + this.MaterialsFile);
+        // an absolute path cannot follow "./"
+        string materialsName = Path.IsPathRooted(this.MaterialsFile) ? Path.GetFileName(this.MaterialsFile) : this.MaterialsFile;
+        writer.WriteLine("mtllib ./" + materialsName);
 
         var materialStream = this.FileCreator(this.MaterialsFile);
         var materialWriter = new StreamWriter(materialStream);
