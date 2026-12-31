@@ -310,7 +310,7 @@
 
   <h3 id="HelixToolkit_Wpf_ObjExporter_MaterialsFile" data-uid="HelixToolkit.Wpf.ObjExporter.MaterialsFile">
     <span dir="auto">MaterialsFile</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L96"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L97"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the materials file.</p>
@@ -328,7 +328,8 @@
   <h4 class="section">Property Value</h4>
   <dl class="parameters">
     <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd><p>The materials file.</p>
+    <dd><p>The materials file. If this is an absolute path, only the file name is written to the .obj file,
+so both files should be in the same folder.</p>
 </dd>
   </dl>
 
@@ -343,7 +344,7 @@
 
   <h3 id="HelixToolkit_Wpf_ObjExporter_SwitchYZ" data-uid="HelixToolkit.Wpf.ObjExporter.SwitchYZ">
     <span dir="auto">SwitchYZ</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L101"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L102"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets a value indicating whether to switch Y and Z coordinates.</p>
@@ -375,7 +376,7 @@
 
   <h3 id="HelixToolkit_Wpf_ObjExporter_TextureExtension" data-uid="HelixToolkit.Wpf.ObjExporter.TextureExtension">
     <span dir="auto">TextureExtension</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L114"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L115"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the texture extension (.png or .jpg).</p>
@@ -408,7 +409,7 @@
 
   <h3 id="HelixToolkit_Wpf_ObjExporter_TextureFolder" data-uid="HelixToolkit.Wpf.ObjExporter.TextureFolder">
     <span dir="auto">TextureFolder</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L106"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L107"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the texture folder.</p>
@@ -440,7 +441,7 @@
 
   <h3 id="HelixToolkit_Wpf_ObjExporter_TextureQualityLevel" data-uid="HelixToolkit.Wpf.ObjExporter.TextureQualityLevel">
     <span dir="auto">TextureQualityLevel</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L131"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L132"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the texture quality level (for JPEG encoding).</p>
@@ -474,7 +475,7 @@ The default value is 90.</p>
 
   <h3 id="HelixToolkit_Wpf_ObjExporter_TextureSize" data-uid="HelixToolkit.Wpf.ObjExporter.TextureSize">
     <span dir="auto">TextureSize</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L122"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L123"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the texture size.</p>
@@ -543,7 +544,7 @@ The default value is 90.</p>
 
   <h3 id="HelixToolkit_Wpf_ObjExporter_Close_HelixToolkit_Wpf_ObjExporter_ObjWriters_" data-uid="HelixToolkit.Wpf.ObjExporter.Close(HelixToolkit.Wpf.ObjExporter.ObjWriters)">
     <span dir="auto">Close(ObjWriters)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L263"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L266"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Closes the specified writer.</p>
@@ -576,7 +577,7 @@ The default value is 90.</p>
 
   <h3 id="HelixToolkit_Wpf_ObjExporter_Create_System_IO_Stream_" data-uid="HelixToolkit.Wpf.ObjExporter.Create(System.IO.Stream)">
     <span dir="auto">Create(Stream)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L237"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L238"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the specified stream.</p>
@@ -615,7 +616,7 @@ The default value is 90.</p>
 
   <h3 id="HelixToolkit_Wpf_ObjExporter_ExportMesh_System_IO_StreamWriter_System_Windows_Media_Media3D_MeshGeometry3D_System_Windows_Media_Media3D_Transform3D_" data-uid="HelixToolkit.Wpf.ObjExporter.ExportMesh(System.IO.StreamWriter,System.Windows.Media.Media3D.MeshGeometry3D,System.Windows.Media.Media3D.Transform3D)">
     <span dir="auto">ExportMesh(StreamWriter, MeshGeometry3D?, Transform3D)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L139"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L140"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Exports the mesh.</p>
@@ -654,7 +655,7 @@ The default value is 90.</p>
 
   <h3 id="HelixToolkit_Wpf_ObjExporter_ExportModel_HelixToolkit_Wpf_ObjExporter_ObjWriters_System_Windows_Media_Media3D_GeometryModel3D_System_Windows_Media_Media3D_Transform3D_" data-uid="HelixToolkit.Wpf.ObjExporter.ExportModel(HelixToolkit.Wpf.ObjExporter.ObjWriters,System.Windows.Media.Media3D.GeometryModel3D,System.Windows.Media.Media3D.Transform3D)">
     <span dir="auto">ExportModel(ObjWriters, GeometryModel3D, Transform3D)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L275"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/helix-toolkit/helix-toolkit/blob/develop3/Source/HelixToolkit.Wpf/Exporters/ObjExporter.cs/#L278"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The export model.</p>
