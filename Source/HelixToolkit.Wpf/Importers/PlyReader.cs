@@ -203,55 +203,10 @@ public sealed class PlyReader : ModelReader
     /// </remarks>
     public Tuple<PlyHeader, List<PlyElement>> LoadPlyFile(Stream plyFileStream)
     {
-        var headerLines = new List<string>();
-        Int64 startPosition = 0;
-        var textReader = new StreamReader(plyFileStream);
         plyFileStream.Position = 0;
-        plyFileStream.Seek(0, SeekOrigin.Begin);
 
-        var readingHeader = true;
-        var headerLineBuilders = new List<StringBuilder>() { new StringBuilder() };
-        var newLineCharMet = false;
-
-        while (readingHeader && textReader.EndOfStream == false)
-        {
-            var currentChar = (char)textReader.Read();
-
-            if (currentChar == '\r' || currentChar == '\n')
-            {
-                if (newLineCharMet)
-                    startPosition++;
-                else
-                {
-                    newLineCharMet = true;
-                    headerLineBuilders.Add(new StringBuilder());
-                    startPosition++;
-                }
-            }
-            else
-            {
-                if (headerLineBuilders.Count > 2 && headerLineBuilders[headerLineBuilders.Count - 2].ToString() == "end_header")
-                {
-                    headerLineBuilders.RemoveAt(headerLineBuilders.Count - 1);
-                    readingHeader = false;
-                }
-                else
-                {
-                    newLineCharMet = false;
-                    headerLineBuilders.Last().Append(currentChar.ToString());
-                    startPosition++;
-                }
-            }
-        }
-
-        foreach (var headerLineBuilder in headerLineBuilders)
-        {
-            headerLines.Add(headerLineBuilder.ToString());
-        }
-
-        var plyHeader = ReadHeader(headerLines.ToArray());
+        var plyHeader = ReadHeader(ReadHeaderLines(plyFileStream));
         var plyBody = new List<PlyElement>();
-        plyFileStream.Position = startPosition;
 
         switch (plyHeader.FormatType)
         {
@@ -268,8 +223,6 @@ public sealed class PlyReader : ModelReader
                 break;
         }
 
-        textReader.Dispose();
-        textReader.Close();
         return new Tuple<PlyHeader, List<PlyElement>>(plyHeader, plyBody);
     }
 
@@ -566,6 +519,55 @@ public sealed class PlyReader : ModelReader
     #region Private methods
 
     /// <summary>
+    /// Reads the header lines and leaves the stream at the first byte of the body.
+    /// </summary>
+    /// <param name="stream"></param>
+    /// <returns></returns>
+    private static string[] ReadHeaderLines(Stream stream)
+    {
+        var headerLines = new List<string>();
+        var lineBytes = new List<byte>();
+        var isCrLf = true;
+        int currentByte;
+
+        while ((currentByte = stream.ReadByte()) != -1)
+        {
+            if (currentByte != '\r' && currentByte != '\n')
+            {
+                lineBytes.Add((byte)currentByte);
+                continue;
+            }
+
+            // Skip the \n of \r\n, but nothing else: a binary body can start with the value of \r or \n.
+            if (currentByte == '\r' && isCrLf)
+            {
+                var nextByte = stream.ReadByte();
+                isCrLf = nextByte == '\n';
+                if (!isCrLf && nextByte != -1)
+                {
+                    stream.Position--;
+                }
+            }
+
+            if (lineBytes.Count == 0)
+            {
+                continue;
+            }
+
+            var line = Encoding.UTF8.GetString(lineBytes.ToArray());
+            headerLines.Add(line);
+            lineBytes.Clear();
+
+            if (line == "end_header")
+            {
+                break;
+            }
+        }
+
+        return headerLines.ToArray();
+    }
+
+    /// <summary>
     /// Reads and validates the header lines of a ply file.
     /// </summary>
     /// <param name="headerLines">The lines to read.</param>
@@ -825,6 +827,11 @@ public sealed class PlyReader : ModelReader
                 if (currentElementIdx < plyHeader.Elements.Length)
                 {
                     var currentLine = reader.ReadLine()?.Trim();
+                    if (string.IsNullOrEmpty(currentLine))
+                    {
+                        continue;
+                    }
+
                     var lineDataArr = currentLine?.Split(' ');
                 readElementInstance:
                     if (currentIdx < currentHeadElement.Count)
