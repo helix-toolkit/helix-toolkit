@@ -2,6 +2,12 @@
 
 <img src='https://avatars3.githubusercontent.com/u/8432523?s=200&v=4' width='64' />
 
+# Project Update
+
+We are currently developing the [next generation helix toolkit engine](https://github.com/helix-toolkit/helix-toolkit-nex) based on Vulcan with modern 3D engine architecture (supports Windows and Linux). 
+
+Please provide feature requests [here](https://github.com/helix-toolkit/helix-toolkit-nex/discussions/6).
+
 # Helix Toolkit
 
 **Helix Toolkit is a collection of 3D components for .NET Framework.**
@@ -133,10 +139,6 @@ Please use the following template to report bugs.
 - Issue: 
 - Reproduce Steps:
 - Sample Code:
-
-## What's next?
-
-We are currently developing the [next generation helix toolkit engine](https://github.com/helix-toolkit/helix-toolkit-nex) based on vulkun with modern 3D engine architecture. You can provide feature requests [here](https://github.com/helix-toolkit/helix-toolkit-nex/discussions/6).
 
 ## News
 
