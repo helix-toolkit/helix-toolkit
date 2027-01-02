@@ -1,4 +1,5 @@
-﻿using System.IO;
+﻿using System.Globalization;
+using System.IO;
 using System.Text;
 using System.Windows.Media.Media3D;
 using System.Windows.Threading;
@@ -709,28 +710,28 @@ public sealed class PlyReader : ModelReader
                 break;
             case PlyDataTypes._uint8:
             case PlyDataTypes._uchar:
-                result = Convert.ToByte(propValue);
+                result = Convert.ToByte(propValue, CultureInfo.InvariantCulture);
                 break;
             case PlyDataTypes._short:
-                result = short.Parse(propValue);
+                result = short.Parse(propValue, CultureInfo.InvariantCulture);
                 break;
             case PlyDataTypes._ushort:
-                result = ushort.Parse(propValue);
+                result = ushort.Parse(propValue, CultureInfo.InvariantCulture);
                 break;
             case PlyDataTypes._int:
             case PlyDataTypes._int32:
-                result = int.Parse(propValue);
+                result = int.Parse(propValue, CultureInfo.InvariantCulture);
                 break;
             case PlyDataTypes._uint:
             case PlyDataTypes._uint32:
-                result = uint.Parse(propValue);
+                result = uint.Parse(propValue, CultureInfo.InvariantCulture);
                 break;
             case PlyDataTypes._float:
             case PlyDataTypes._float32:
-                result = float.Parse(propValue);
+                result = float.Parse(propValue, CultureInfo.InvariantCulture);
                 break;
             case PlyDataTypes._double:
-                result = double.Parse(propValue);
+                result = double.Parse(propValue, CultureInfo.InvariantCulture);
                 break;
             default:
                 break;
